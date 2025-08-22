@@ -1,0 +1,2756 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Purchase Listing Vendors</title>
+
+    <!-- Bootstrap 4.0.0 -->
+    <link rel="stylesheet" type="text/css" href="assets/third-party/bootstrap/4.5.0/css/bootstrap.min.css"/>
+    <!-- Font Awesome 5.0.8 -->
+    <link rel="stylesheet" type="text/css" href="assets/third-party/font-awesome/5.0.8/web-fonts-with-css/css/fontawesome-all.min.css"/>
+    <!-- Ion Icons -->
+    <link href="https://unpkg.com/ionicons@4.5.0/dist/css/ionicons.min.css" rel="stylesheet">
+    <!-- jQuery UI 1.12.1-->
+    <link rel="stylesheet" type="text/css" href="assets/third-party/jquery-ui/1.12.1/jquery-ui.min.css"/>
+    <!-- Bootstrap Select style -->
+    <link rel="stylesheet" type="text/css" href="assets/third-party/bootstrap-select/1.13.0/css/bootstrap-select.min.css">
+    <!-- TOAST style -->
+    <link rel="stylesheet" type="text/css" href="assets/third-party/toast/1.3.1/src/jquery.toast.css">
+    <!-- custom bootstrap css -->
+    <link rel="stylesheet" type="text/css" href="assets/css/custom.css"/>
+    <!-- theme css -->
+    <link rel="stylesheet" type="text/css" href="assets/css/theme.css"/>
+
+    <!-- REVOLUTION SETTINGS STYLES 5.1.6 -->
+    <link rel="stylesheet" type="text/css" href="assets/third-party/revolution/5.1.6/css/settings.css"/>
+    <link rel="stylesheet" type="text/css" href="assets/third-party/revolution/5.1.6/css/layers.css"/>
+
+    <!-- Dropzone -->
+    <link rel="stylesheet" href="assets/third-party/dropzone/5.7.0/dist/dropzone.css">
+    <!-- Chosen -->
+    <link rel="stylesheet" href="assets/third-party/chosen/1.8.7/chosen.min.css">
+
+    <!-- jQuery 3.2.0 -->
+    <script src="assets/third-party/jquery/3.2.0/jquery-3.2.0.min.js"></script>
+
+    <!-- Amcharts -->
+    <script src="assets/third-party/amcharts/4.9.17/core.js"></script>
+    <script src="assets/third-party/amcharts/4.9.17/charts.js"></script>
+    <script src="assets/third-party/amcharts/4.9.17/themes/animated.js"></script>
+  </head>
+
+  <body class="custom theme">
+    <header class="container-fluid header home sps b_fff">
+      <div class="container">
+        <div class="top row no-gutters">
+          <div class="col-12">
+            <a href="#" class="logo-link">
+              <img class="logo img-responsive img-fluid" src="assets/images/logo.png" alt="Beco Marketplace"/>
+              <img class="logo-white img-responsive img-fluid" src="assets/images/logo-white.png" alt="Beco Marketplace"/>
+            </a>
+            <div class="btn-menus btn-group" role="group" aria-label="Main menu and Categories Button">
+              <div class="btn-group" role="group">
+                <button id="categoriesBtn" type="button" class="btn btn-secondary dropdown-toggle f_l_b t24 d-flex flex-row align-items-center justify-content-center" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span>beco</span></button>
+                <div class="dropdown-menu f_l_b t16 c_333" aria-labelledby="categoriesBtn">
+                  <a class="dropdown-item" href="#">Finance</a>
+                  <a class="dropdown-item" href="#">CRM</a>
+                  <a class="dropdown-item" href="#">Interior Design</a>
+                  <a class="dropdown-item" href="#">VoIP</a>
+                  <a class="dropdown-item" href="#">Event Planning</a>
+                  <a class="dropdown-item" href="#">Website Design</a>
+                  <a class="dropdown-item" href="#">Website Design</a>
+                  <a class="dropdown-item" href="#">Accounting</a>
+                  <a class="dropdown-item" href="#">ERP</a>
+                  <a class="dropdown-item" href="#">Recruitment</a>
+                  <a class="dropdown-item" href="#">Office Design</a>
+                </div>
+              </div>
+              <div class="btn-group" role="group">
+                <button id="mainBtn" type="button" class="btn btn-secondary dropdown-toggle f_l_b t24 d-flex flex-row align-items-center justify-content-center" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span>business</span></button>
+                <div class="dropdown-menu f_l_b t16 c_333" aria-labelledby="mainBtn">
+                  <a class="dropdown-item" href="#">Business</a>
+                  <a class="dropdown-item" href="#">Solutions</a>
+                  <a class="dropdown-item" href="#">About</a>
+                  <a class="dropdown-item" href="#">Track Your Order</a>
+                  <a class="dropdown-item" href="#">Help</a>
+                </div>
+              </div>
+            </div> 
+            <div class="btn-group float-categories-icon" role="group">
+              <button id="floatCategoriesBtn" type="button" class="btn btn-secondary dropdown-toggle f_l_b t32" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><span class="categories-logo"></span></button>
+              <div class="dropdown-menu float-cat-mobile f_l_b t16 c_333" aria-labelledby="floatingCategoriesBtn">
+                <a class="dropdown-item" href="#">Finance</a>
+                <a class="dropdown-item" href="#">CRM</a>
+                <a class="dropdown-item" href="#">Interior Design</a>
+                <a class="dropdown-item" href="#">VoIP</a>
+                <a class="dropdown-item" href="#">Event Planning</a>
+                <a class="dropdown-item" href="#">Website Design</a>
+                <a class="dropdown-item" href="#">Website Design</a>
+                <a class="dropdown-item" href="#">Accounting</a>
+                <a class="dropdown-item" href="#">ERP</a>
+                <a class="dropdown-item" href="#">Recruitment</a>
+                <a class="dropdown-item" href="#">Office Design</a>
+              </div>
+              <div class="dropdown-menu float-cat-widescreen wide-category-menu" aria-labelledby="floatingCategoriesBtn">
+                <div class="category-menu">
+                  <div class="row">
+                    <div class="col-12">
+                      <ul class="list_unstyled list-inline list1">
+                        <li class="list-inline-item">
+                          <a href="#" class="link f_muli_b t16 c_0080fe">Category 1</a>
+                          <ul class="list-unstyled link-sub">
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                          </ul>
+                        </li>
+                        <li class="list-inline-item">
+                          <a href="#" class="link f_muli_b t16 c_0080fe">Category 2</a>
+                          <ul class="list-unstyled link-sub">
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                          </ul>
+                        </li>
+                        <li class="list-inline-item">
+                          <a href="#" class="link f_muli_b t16 c_0080fe">Category 3</a>
+                          <ul class="list-unstyled link-sub">
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                          </ul>
+                        </li>
+                        <li class="list-inline-item">
+                          <a href="#" class="link f_muli_b t16 c_0080fe">Category 4</a>
+                          <ul class="list-unstyled link-sub">
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                          </ul>
+                        </li>
+                        <li class="list-inline-item">
+                          <a href="#" class="link f_muli_b t16 c_0080fe">Category 5</a>
+                          <ul class="list-unstyled link-sub">
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="col-12">
+                      <h6 class="subtitle f_muli_b t16 c_0080fe">Menu</h6>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="col-12">
+                      <ul class="list_unstyled list-inline list2">
+                        <li class="list-inline-item">
+                          <a href="#" class="link f_muli_b t16 c_0080fe">Category 1</a>
+                          <ul class="list-unstyled link-sub">
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                          </ul>
+                        </li>
+                        <li class="list-inline-item">
+                          <a href="#" class="link f_muli_b t16 c_0080fe">Category 2</a>
+                          <ul class="list-unstyled link-sub">
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                          </ul>
+                        </li>
+                        <li class="list-inline-item">
+                          <a href="#" class="link f_muli_b t16 c_0080fe">Category 3</a>
+                          <ul class="list-unstyled link-sub">
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                          </ul>
+                        </li>
+                        <li class="list-inline-item">
+                          <a href="#" class="link f_muli_b t16 c_0080fe">Category 4</a>
+                          <ul class="list-unstyled link-sub">
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                          </ul>
+                        </li>
+                        <li class="list-inline-item">
+                          <a href="#" class="link f_muli_b t16 c_0080fe">Category 5</a>
+                          <ul class="list-unstyled link-sub">
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            <li><a href="#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                          </ul>
+                        </li>
+                      </ul>
+                    </div>
+                  </div>
+                  <div class="row">
+                    <div class="col-12 c_0080fe">
+                      <a class="btn btn-center f_muli_b t12">view all</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <ul class="list-unstyled list-inline access-links float-right f_l_b t14 c_0080fe">
+              <li class="list-inline-item cart-icon"><a href="purchase-listing-vendors.html" class="link"><span class="badge badge-light">3</span></a></li>
+              <li class="list-inline-item bell-icon"><a href="#" class="link" data-toggle="collapse" data-target="#bellDropdown" aria-controls="bellDropdown"><span class="badge badge-light">3</span></a></li>
+              <li class="list-inline-item list-icon">
+                <a href="#" class="link d-none d-sm-inline-block" data-toggle="collapse" data-target="#cartDropdown" aria-controls="cartDropdown"></a>
+                <a href="purchase-listing-vendors.html" class="link d-inline-block d-sm-none"></a>
+              </li>
+              <li class="list-inline-item search-icon">
+                <a class="link" data-toggle="collapse" href="#searchbar" role="button" aria-expanded="false" aria-controls="searchbar"><i class="fas fa-search"></i></a>
+                <div class="search-div float-left collapse" id="searchbar">
+                  <button class="search-close btn" data-toggle="collapse" href="#searchbar" role="button" aria-expanded="false" aria-controls="searchbar"><i class="fas fa-chevron-right"></i></button>
+                  <div class="input-group">
+                    <div class="input-group-prepend f_r_l t14 c_333">
+                      <button class="btn btn-dropdown btn-outline-secondary dropdown-toggle t14 c_333" type="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">All</button>
+                      <div class="dropdown-menu">
+                        <a class="dropdown-item" href="#">All</a>
+                        <a class="dropdown-item" href="#">Interior Design</a>
+                        <a class="dropdown-item" href="#">VoIP</a>
+                        <a class="dropdown-item" href="#">CRM</a>
+                        <a class="dropdown-item" href="#">Website Design</a>
+                        <a class="dropdown-item" href="#">Event Planning</a>
+                        <a class="dropdown-item" href="#">Accounting</a>
+                        <a class="dropdown-item" href="#">ERP</a>
+                        <a class="dropdown-item" href="#">Recruitment</a>
+                        <a class="dropdown-item" href="#">Office Interior Design</a>
+                      </div>
+                    </div>
+                    <input type="text" class="form-control f_r_li t14 c_333" aria-label="Im looking for..." placeholder="Im looking for...">
+                    <div class="input-group-append">
+                      <button class="btn btn-search btn-outline-secondary" type="button"><i class="fas fa-search"></i></button>
+                    </div>
+                  </div>
+                  <ul class="list-group w-100 d-none">
+                    <li class="list-group-item">
+                      <a href="/beco-portal/companies/search/building_and_construction">
+                        <span></span>Building and Construction
+                      </a>
+                    </li>
+                    <li class="list-group-item">
+                      <a href="/beco-portal/companies/search/building_and_construction">
+                        <span></span>Building
+                      </a>
+                    </li>
+                    <li class="list-group-item">
+                      <a href="/beco-portal/companies/search/building_and_construction">
+                        <span></span>Construction
+                      </a>
+                    </li>
+                  </ul>
+                </div>
+              </li>
+              <li class="list-inline-item user-icon"><a href="#" class="link"></a></li>
+              <li class="list-inline-item signup-link"><a href="#" onclick="openSignUpForm()" class="link">Sign Up</a></li>
+              <li class="list-inline-item login-link"><a href="#" onclick="openLoginEmailForm()" class="link">Login</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="row bottom">
+          <div class="col-12">
+            <nav class="navbar navbar-expand-lg p-0">
+              <button class="navbar-toggler float-left" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <i class="fas fa-bars fa-lg"></i>
+              </button>
+              <div class="dropdown show">
+                <button class="btn btn-left btn-categories dropdown-toggle f_l_b t16 c_fff" id="wideCategoryBtn" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                  <span class="text">
+                    Categories
+                  </span>
+                  <div class="categories-icon">
+                    <span class="categories-logo"></span>
+                  </div>
+                </button>
+                <div class="dropdown-menu wide-category-menu" aria-labelledby="wideCategoryBtn">
+                  <div class="category-menu">
+                    <div class="row">
+                      <div class="col-12">
+                        <ul class="list_unstyled list-inline list1">
+                          <li class="list-inline-item">
+                            <a href"#" class="link f_muli_b t16 c_0080fe">Category 1</a>
+                            <ul class="list-unstyled link-sub">
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            </ul>
+                          </li>
+                          <li class="list-inline-item">
+                            <a href"#" class="link f_muli_b t16 c_0080fe">Category 2</a>
+                            <ul class="list-unstyled link-sub">
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            </ul>
+                          </li>
+                          <li class="list-inline-item">
+                            <a href"#" class="link f_muli_b t16 c_0080fe">Category 3</a>
+                            <ul class="list-unstyled link-sub">
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            </ul>
+                          </li>
+                          <li class="list-inline-item">
+                            <a href"#" class="link f_muli_b t16 c_0080fe">Category 4</a>
+                            <ul class="list-unstyled link-sub">
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            </ul>
+                          </li>
+                          <li class="list-inline-item">
+                            <a href"#" class="link f_muli_b t16 c_0080fe">Category 5</a>
+                            <ul class="list-unstyled link-sub">
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            </ul>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="col-12">
+                        <h6 class="subtitle f_muli_b t16 c_0080fe">Menu</h6>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="col-12">
+                        <ul class="list_unstyled list-inline list2">
+                          <li class="list-inline-item">
+                            <a href"#" class="link f_muli_b t16 c_0080fe">Category 1</a>
+                            <ul class="list-unstyled link-sub">
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            </ul>
+                          </li>
+                          <li class="list-inline-item">
+                            <a href"#" class="link f_muli_b t16 c_0080fe">Category 2</a>
+                            <ul class="list-unstyled link-sub">
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            </ul>
+                          </li>
+                          <li class="list-inline-item">
+                            <a href"#" class="link f_muli_b t16 c_0080fe">Category 3</a>
+                            <ul class="list-unstyled link-sub">
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            </ul>
+                          </li>
+                          <li class="list-inline-item">
+                            <a href"#" class="link f_muli_b t16 c_0080fe">Category 4</a>
+                            <ul class="list-unstyled link-sub">
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            </ul>
+                          </li>
+                          <li class="list-inline-item">
+                            <a href"#" class="link f_muli_b t16 c_0080fe">Category 5</a>
+                            <ul class="list-unstyled link-sub">
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                              <li><a href"#" class="link f_muli_b t12 f_muli_b">Subcategory</a></li>
+                            </ul>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                    <div class="row">
+                      <div class="col-12 c_0080fe">
+                        <a class="btn btn-center f_muli_b t12">view all</a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="collapse navbar-collapse w-100 w-lg-auto" id="navbarSupportedContent">
+                <ul class="ml-auto ml-md-0 mr-md-auto w-100 w-lg-auto navbar-nav justify-content-end list-md-inline f_l_b t16 c_333">
+                  <li class="nav-item list-md-inline-item">
+                    <a class="nav-link" href="index.html">Business</a>
+                  </li>
+                  <li class="nav-item list-md-inline-item">
+                    <a class="nav-link" href="about.html">Solutions</a>
+                  </li>
+                  <li class="nav-item list-md-inline-item">
+                    <a class="nav-link" href="services.html">About</a>
+                  </li>
+                  <li class="nav-item list-md-inline-item">
+                    <a class="nav-link" href="blog.html">Tract Your Order</a>
+                  </li>
+                  <li class="nav-item list-md-inline-item">
+                    <a class="nav-link" href="contact.html">Help</a>
+                  </li>
+                </ul>
+              </div>
+            </nav>
+            <div class="collapse row" id="bellDropdown">
+              <div class="col-12 d-flex align-items-center justify-content-start">
+                <h5 class="f_l_sb t10 c_0580fa">Notifications</h5>
+              </div>
+              <div class="col-12 d-flex align-items-center justify-content-start">
+                <p class="text f_l_m t14 c_333"><span class="highlighted c_0080fe">Username</span>is requesting for RFI <a href="#" class="btn btn-approve btn-center f_l_r t10 c_fefefe">Approve</a><a href="#" class="btn btn-rejected btn-center f_l_r t10 c_fefefe">Reject</a><a href="#" class="btn btn-view btn-center f_l_r t10 c_0580fe">View</a></p>
+              </div>
+              <div class="col-12 d-flex align-items-center justify-content-start">
+                <p class="text f_l_m t14 c_333"><span class="highlighted c_0080fe">Company</span>has release info on <a href="#" class="link c_0080fe">Project: Products/Service Name</a></p>
+              </div>
+            </div>
+            <div class="collapse row" id="cartDropdown">
+              <div class="col-12">
+                <div class="title-row row">
+                  <div class="col-12">
+                    <h4 class="title f_l_b t24 c_0580fa float-left">Requested Vendors</h4>
+                    <button class="btn btn-trash">
+                      <i class="far fa-trash-alt float-right"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-12">
+                    <table class="table vendors-table">
+                      <thead class="heading f_l_sb t18 c_333">
+                        <tr>
+                          <th scope="col"></th>
+                          <th scope="col">Products & Services</th>
+                          <th scope="col">Rating</th>
+                          <th scope="col">Status</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        <tr class="separator">
+                          <th scope="row">
+                            <i class="fas fa-sort-down"></i>
+                          </th>
+                          <td colspan="3">
+                            <h5 class="table-title f_l_b t24 c_0580fa float-left">Graphic Design</h5>
+                            <h6 class="subtitle f_l_r t16 c_ccc">0 Products & Services Selected</h6>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row">
+                            <input type="checkbox" aria-label="Checkbox for following text input">
+                          </th>
+                          <td>
+                            <div class="product-row row">
+                              <div class="product-logo d-flex align-items-center justify-content-center col-12 col-sm-4 col-md-3">
+                                <img class="img-responsive img-fluid" src="assets/images/product-services-logo.png" alt="Product & Services"/>
+                              </div>
+                              <div class="col-12 col-sm-8 col-md-9">
+                                <h5 class="product-title f_l_sb t18 c_333">J2 Media Solutions Pte Ltd</h5>
+                                <h6 class="subtitle f_l_sb t14 c_333">Product or Services Name</h6>
+                              </div>
+                            </div>
+                          </td>
+                          <td>
+                            <!-- Chart code -->
+                            <script>
+                              am4core.ready(function() {
+
+                                // Themes begin
+                                am4core.useTheme(am4themes_animated);
+                                // Themes end
+
+                                // Create chart instance
+                                var chart = am4core.create("vendorChart1", am4charts.PieChart);
+
+                                // Add data
+                                chart.data = [ 
+                                  {
+                                    "rate": 33,
+                                    "category": "Service",
+                                    "color": am4core.color("#fec93f")
+                                  }, {
+                                    "rate": 33,
+                                    "category": "Quality",
+                                    "color": am4core.color("#f86c27")
+                                  }, {
+                                    "rate": 33,
+                                    "category": "Price",
+                                    "color": am4core.color("#8bda7c")
+                                  }
+                                ];
+
+                                // Set inner radius
+                                chart.innerRadius = am4core.percent(50);
+
+                                // Add and configure Series
+                                var pieSeries = chart.series.push(new am4charts.PieSeries());
+                                pieSeries.dataFields.value = "rate";
+                                pieSeries.dataFields.category = "category";
+                                pieSeries.slices.template.stroke = am4core.color("#fff");
+                                pieSeries.slices.template.strokeWidth = 5;
+                                pieSeries.slices.template.strokeOpacity = 1;
+                                pieSeries.slices.template.propertyFields.fill = "color"; 
+                                pieSeries.labels.template.disabled = true;
+                                pieSeries.ticks.template.disabled = true;
+
+                                // This creates initial animation
+                                pieSeries.hiddenState.properties.opacity = 1;
+                                pieSeries.hiddenState.properties.endAngle = -90;
+                                pieSeries.hiddenState.properties.startAngle = -90;
+
+                                // Add label
+                                chart.innerRadius = 50;
+                                var label = chart.seriesContainer.createChild(am4core.Label);
+                                label.fill = am4core.color("#0580FA");
+                                label.horizontalCenter = "middle";
+                                label.verticalCenter = "bottom";
+                                label.fontSize = 14;
+                                label.text = "5.0";
+
+                                var label2 = chart.seriesContainer.createChild(am4core.Label);
+                                label2.fill = am4core.color("#0580FA");
+                                label2.horizontalCenter = "middle";
+                                label2.verticalCenter = "top";
+                                label2.fontSize = 10;
+                                label2.text = "Overall";
+                              }); // end am4core.ready()
+                            </script>
+
+                            <div id="vendorChart1" class="rating-chart header-chart"></div>
+                          </td>
+                          <td>
+                            <button class="btn btn-rfi btn-left d-inline f_l_sb t14 c_f96a1f">RFI</button>
+                            <button class="btn btn-rfq btn-left d-inline f_l_sb t14 c_ffca30">RFQ</button>
+                            <button class="btn btn-view btn-left d-inline f_l_sb t14 c_8bdb75">View Info</button>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row">
+                            <input type="checkbox" aria-label="Checkbox for following text input">
+                          </th>
+                          <td>
+                            <div class="product-row row">
+                              <div class="product-logo d-flex align-items-center justify-content-center col-12 col-sm-4 col-md-3">
+                                <img class="img-responsive img-fluid" src="assets/images/product-services-logo.png" alt="Product & Services"/>
+                              </div>
+                              <div class="col-12 col-sm-8 col-md-9">
+                                <h5 class="product-title f_l_sb t18 c_333">J2 Media Solutions Pte Ltd</h5>
+                                <h6 class="subtitle f_l_sb t14 c_333">Product or Services Name</h6>
+                              </div>
+                            </div>
+                          </td>
+                          <td>
+                            <!-- Chart code -->
+                            <script>
+                              am4core.ready(function() {
+
+                                // Themes begin
+                                am4core.useTheme(am4themes_animated);
+                                // Themes end
+
+                                // Create chart instance
+                                var chart = am4core.create("vendorChart2", am4charts.PieChart);
+
+                                // Add data
+                                chart.data = [ 
+                                  {
+                                    "rate": 33,
+                                    "category": "Service",
+                                    "color": am4core.color("#fec93f")
+                                  }, {
+                                    "rate": 33,
+                                    "category": "Quality",
+                                    "color": am4core.color("#f86c27")
+                                  }, {
+                                    "rate": 33,
+                                    "category": "Price",
+                                    "color": am4core.color("#8bda7c")
+                                  }
+                                ];
+
+                                // Set inner radius
+                                chart.innerRadius = am4core.percent(50);
+
+                                // Add and configure Series
+                                var pieSeries = chart.series.push(new am4charts.PieSeries());
+                                pieSeries.dataFields.value = "rate";
+                                pieSeries.dataFields.category = "category";
+                                pieSeries.slices.template.stroke = am4core.color("#fff");
+                                pieSeries.slices.template.strokeWidth = 5;
+                                pieSeries.slices.template.strokeOpacity = 1;
+                                pieSeries.slices.template.propertyFields.fill = "color"; 
+                                pieSeries.labels.template.disabled = true;
+                                pieSeries.ticks.template.disabled = true;
+
+                                // This creates initial animation
+                                pieSeries.hiddenState.properties.opacity = 1;
+                                pieSeries.hiddenState.properties.endAngle = -90;
+                                pieSeries.hiddenState.properties.startAngle = -90;
+
+                                // Add label
+                                chart.innerRadius = 50;
+                                var label = chart.seriesContainer.createChild(am4core.Label);
+                                label.fill = am4core.color("#0580FA");
+                                label.horizontalCenter = "middle";
+                                label.verticalCenter = "bottom";
+                                label.fontSize = 14;
+                                label.text = "5.0";
+
+                                var label2 = chart.seriesContainer.createChild(am4core.Label);
+                                label2.fill = am4core.color("#0580FA");
+                                label2.horizontalCenter = "middle";
+                                label2.verticalCenter = "top";
+                                label2.fontSize = 10;
+                                label2.text = "Overall";
+                              }); // end am4core.ready()
+                            </script>
+
+                            <div id="vendorChart2" class="rating-chart header-chart"></div>
+                          </td>
+                          <td>
+                            <button class="btn btn-rfi btn-left d-inline f_l_sb t14 c_f96a1f">RFI</button>
+                            <button class="btn btn-rfq btn-left d-inline f_l_sb t14 c_ffca30">RFQ</button>
+                            <button class="btn btn-view btn-left d-inline f_l_sb t14 c_8bdb75">View Quote</button>
+                          </td>
+                        </tr>
+                        <tr class="separator">
+                          <th scope="row">
+                            <i class="fas fa-sort-down"></i>
+                          </th>
+                          <td colspan="3">
+                            <h5 class="table-title f_l_b t24 c_0580fa float-left">Cleaning Services</h5>
+                            <h6 class="subtitle f_l_r t16 c_ccc">0 Products & Services Selected</h6>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row">
+                            <input type="checkbox" aria-label="Checkbox for following text input">
+                          </th>
+                          <td>
+                            <div class="product-row row">
+                              <div class="product-logo d-flex align-items-center justify-content-center col-12 col-sm-4 col-md-3">
+                                <img class="img-responsive img-fluid" src="assets/images/product-services-logo.png" alt="Product & Services"/>
+                              </div>
+                              <div class="col-12 col-sm-8 col-md-9">
+                                <h5 class="product-title f_l_sb t18 c_333">J2 Media Solutions Pte Ltd</h5>
+                                <h6 class="subtitle f_l_sb t14 c_333">Product or Services Name</h6>
+                              </div>
+                            </div>
+                          </td>
+                          <td>
+                            <!-- Chart code -->
+                            <script>
+                              am4core.ready(function() {
+
+                                // Themes begin
+                                am4core.useTheme(am4themes_animated);
+                                // Themes end
+
+                                // Create chart instance
+                                var chart = am4core.create("vendorChart3", am4charts.PieChart);
+
+                                // Add data
+                                chart.data = [ 
+                                  {
+                                    "rate": 33,
+                                    "category": "Service",
+                                    "color": am4core.color("#fec93f")
+                                  }, {
+                                    "rate": 33,
+                                    "category": "Quality",
+                                    "color": am4core.color("#f86c27")
+                                  }, {
+                                    "rate": 33,
+                                    "category": "Price",
+                                    "color": am4core.color("#8bda7c")
+                                  }
+                                ];
+
+                                // Set inner radius
+                                chart.innerRadius = am4core.percent(50);
+
+                                // Add and configure Series
+                                var pieSeries = chart.series.push(new am4charts.PieSeries());
+                                pieSeries.dataFields.value = "rate";
+                                pieSeries.dataFields.category = "category";
+                                pieSeries.slices.template.stroke = am4core.color("#fff");
+                                pieSeries.slices.template.strokeWidth = 5;
+                                pieSeries.slices.template.strokeOpacity = 1;
+                                pieSeries.slices.template.propertyFields.fill = "color"; 
+                                pieSeries.labels.template.disabled = true;
+                                pieSeries.ticks.template.disabled = true;
+
+                                // This creates initial animation
+                                pieSeries.hiddenState.properties.opacity = 1;
+                                pieSeries.hiddenState.properties.endAngle = -90;
+                                pieSeries.hiddenState.properties.startAngle = -90;
+
+                                // Add label
+                                chart.innerRadius = 50;
+                                var label = chart.seriesContainer.createChild(am4core.Label);
+                                label.fill = am4core.color("#0580FA");
+                                label.horizontalCenter = "middle";
+                                label.verticalCenter = "bottom";
+                                label.fontSize = 14;
+                                label.text = "5.0";
+
+                                var label2 = chart.seriesContainer.createChild(am4core.Label);
+                                label2.fill = am4core.color("#0580FA");
+                                label2.horizontalCenter = "middle";
+                                label2.verticalCenter = "top";
+                                label2.fontSize = 10;
+                                label2.text = "Overall";
+                              }); // end am4core.ready()
+                            </script>
+
+                            <div id="vendorChart3" class="rating-chart header-chart"></div>
+                          </td>
+                          <td>
+                            <button class="btn btn-rfi btn-left d-inline f_l_sb t14 c_f96a1f">RFI</button>
+                            <button class="btn btn-rfq btn-left d-inline f_l_sb t14 c_ffca30">RFQ</button>
+                            <button class="btn btn-view btn-left d-inline f_l_sb t14 c_8bdb75">View Info</button>
+                            <button class="btn btn-view btn-left d-inline f_l_sb t14 c_8bdb75">View Quote</button>
+                          </td>
+                        </tr>
+                        <tr>
+                          <th scope="row">
+                            <input type="checkbox" aria-label="Checkbox for following text input">
+                          </th>
+                          <td>
+                            <div class="product-row row">
+                              <div class="product-logo d-flex align-items-center justify-content-center col-12 col-sm-4 col-md-3">
+                                <img class="img-responsive img-fluid" src="assets/images/product-services-logo.png" alt="Product & Services"/>
+                              </div>
+                              <div class="col-12 col-sm-8 col-md-9">
+                                <h5 class="product-title f_l_sb t18 c_333">J2 Media Solutions Pte Ltd</h5>
+                                <h6 class="subtitle f_l_sb t14 c_333">Product or Services Name</h6>
+                              </div>
+                            </div>
+                          </td>
+                          <td>
+                            <!-- Chart code -->
+                            <script>
+                              am4core.ready(function() {
+
+                                // Themes begin
+                                am4core.useTheme(am4themes_animated);
+                                // Themes end
+
+                                // Create chart instance
+                                var chart = am4core.create("vendorChart4", am4charts.PieChart);
+
+                                // Add data
+                                chart.data = [ 
+                                  {
+                                    "rate": 33,
+                                    "category": "Service",
+                                    "color": am4core.color("#fec93f")
+                                  }, {
+                                    "rate": 33,
+                                    "category": "Quality",
+                                    "color": am4core.color("#f86c27")
+                                  }, {
+                                    "rate": 33,
+                                    "category": "Price",
+                                    "color": am4core.color("#8bda7c")
+                                  }
+                                ];
+                                // Set inner radius
+                                chart.innerRadius = am4core.percent(50);
+
+                                // Add and configure Series
+                                var pieSeries = chart.series.push(new am4charts.PieSeries());
+                                pieSeries.dataFields.value = "rate";
+                                pieSeries.dataFields.category = "category";
+                                pieSeries.slices.template.stroke = am4core.color("#fff");
+                                pieSeries.slices.template.strokeWidth = 5;
+                                pieSeries.slices.template.strokeOpacity = 1;
+                                pieSeries.slices.template.propertyFields.fill = "color"; 
+                                pieSeries.labels.template.disabled = true;
+                                pieSeries.ticks.template.disabled = true;
+
+                                // This creates initial animation
+                                pieSeries.hiddenState.properties.opacity = 1;
+                                pieSeries.hiddenState.properties.endAngle = -90;
+                                pieSeries.hiddenState.properties.startAngle = -90;
+
+                                // Add label
+                                chart.innerRadius = 50;
+                                var label = chart.seriesContainer.createChild(am4core.Label);
+                                label.fill = am4core.color("#0580FA");
+                                label.horizontalCenter = "middle";
+                                label.verticalCenter = "bottom";
+                                label.fontSize = 14;
+                                label.text = "5.0";
+
+                                var label2 = chart.seriesContainer.createChild(am4core.Label);
+                                label2.fill = am4core.color("#0580FA");
+                                label2.horizontalCenter = "middle";
+                                label2.verticalCenter = "top";
+                                label2.fontSize = 10;
+                                label2.text = "Overall";
+                              }); // end am4core.ready()
+                            </script>
+
+                            <div id="vendorChart4" class="rating-chart header-chart"></div>
+                          </td>
+                          <td>
+                            <button class="btn btn-rfi btn-left d-inline f_l_sb t14 c_f96a1f">RFI</button>
+                            <button class="btn btn-rfq btn-left d-inline f_l_sb t14 c_ffca30">RFQ</button>
+                            <button class="btn btn-view btn-left d-inline f_l_sb t14 c_8bdb75">View Quote</button>
+                          </td>
+                        </tr>
+                        <tr class="product-listing-footer">
+                          <th scope="row" colspan="4">
+                            <button type="button" data-toggle="collapse" data-target="#cartDropdown" aria-controls="cartDropdown" class="btn btn-center btn-center-md f_l_b t16 c_0580fa">Close</button>
+                          </th>
+                        </tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <div class="containment">
+
+      <section class="container-fluid breadcrumb">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <ul class="list-unstyled list-inline">
+                <li class="list-inline-item"><a href="" class="link f_l_r t14 c_333">Home</a></li>
+                <li class="list-inline-item"><a href="" class="link f_l_r t14 c_333">Graphic Design</a></li>
+                <li class="list-inline-item"><a href="" class="link f_l_r t14 c_333">Website Design</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>    
+
+      <section class="container-fluid purchase-listing">
+        <div class="container">
+          <div class="intro row">
+            <div class="col-12 col-sm-6 col-md-4 col-lg-3 left">
+              <h4 class="blue-title f_l_b t24 c_0580fa">Purchasing Project:</h4>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4 col-lg-6 center">
+              <div class="dropdown">
+                <button class="btn f_l_r t18 c_a0a0a0 dropdown-toggle" type="button" id="dropdownMenuButton" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Select</button>
+                <div class="dropdown-menu f_l_r t18 c_a0a0a0" aria-labelledby="dropdownMenuButton">
+                  <a class="dropdown-item" href="#">Website Design</a>
+                  <a class="dropdown-item" href="#">App Design</a>
+                  <a class="dropdown-item" href="#">Web Development</a>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 col-md-4 col-lg-3 right d-none d-md-block">
+              <a href="purchase-listing-vendors.html" class="btn btn-right f_l_sb t18 c_a0a0a0">Add Vendors<span class="polygon-ellipse"></span></a>
+            </div>
+          </div>
+          <div class="table-row row">
+            <div class="col-12 col-md-7 col-lg-12 left d-none d-lg-block">
+              <button class="btn f_l_sb t18 c_fff">All<span class="badge">11</span></button>
+              <button class="btn f_l_sb t18 c_fff">Shortlisted<span class="badge">5</span></button>
+              <button class="btn f_l_sb t18 c_fff">Rejected<span class="badge">5</span></button>
+              <button class="btn f_l_sb t18 c_fff">Confirmed<span class="badge">1</span></button>
+            </div>
+            <div class="dropdown d-block d-lg-none col-5 p-0">
+              <button class="btn btn-secondary dropdown-toggle f_l_sb t18 c_333 w-100" type="button" id="listing-selector" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Select</button>
+              <div class="dropdown-menu" aria-labelledby="listing-selector">
+                <a class="dropdown-item f_l_sb t18 c_333" data-toggle="tab" href="#nav-listing" role="tab" aria-controls="nav-listing" aria-selected="false">All<span class="badge">11</span></a>
+                <a class="dropdown-item f_l_sb t18 c_333" data-toggle="tab" href="#nav-products-services" role="tab" aria-controls="nav-products-services" aria-selected="false">Shortlisted<span class="badge">5</span></a>
+                <a class="dropdown-item f_l_sb t18 c_333" data-toggle="tab" href="#nav-products-services" role="tab" aria-controls="nav-products-services" aria-selected="false">Rejected<span class="badge">4</span></a>
+                <a class="dropdown-item f_l_sb t18 c_333" data-toggle="tab" href="#nav-products-services" role="tab" aria-controls="nav-products-services" aria-selected="false">Confirmed<span class="badge">1</span></a>
+              </div>
+            </div>
+            <div class="col-7 d-block d-md-none">
+              <button class="btn btn-add-vendor f_l_sb t18 c_a0a0a0 float-right"><i class="fas fa-plus"></i></button>
+            </div>
+            <div class="col-12 p-0">
+              <div class="larger-view d-none d-sm-block">
+                <table class="table">
+                  <thead>
+                    <tr class="f_l_sb t18 c_333">
+                      <th scope="col">Preferred Choice</th>
+                      <th scope="col">Company Name</th>
+                      <th scope="col">Rating</th>
+                      <th scope="col">Requested</th>
+                      <th scope="col">Received</th>
+                      <th scope="col">Quoted Amount</th>
+                      <th scope="col">Quote Status</th>
+                      <th scope="col">Action</th>
+                    </tr>
+                  </thead>
+                  <tbody class="f_l_sb t18 c_333">
+                    <tr class="item1 item">
+                      <th scope="row">
+                        <button class="btn btn-primary btn-collapsible" type="button" data-toggle="collapse" data-target=".item1.child" aria-expanded="false" aria-controls="child"><i class="fas fa-bars"></i></button>1
+                      </th>
+                      <td>
+                        <div class="company-row row">
+                          <div class="col-12">J2 Media Solutions Pte Ltd</div>
+                          <div class="company-icons col-12">
+                            <i class="fas fa-star"><span class="f_l_sb t12 c_fff">Shortlisted</span></i>
+                            <i class="fas fa-circle"><span class="f_l_sb t12 c_fff">Beco Verified</span></i>
+                            <i class="fas fa-arrow-down gray-text"><span class="f_l_sb t12 c_fff">Brochure</span></i>
+                            <i class="fas fa-search search-text"><span class="f_l_sb t12 c_fff">Interesting Items 2</span></i>
+                          </div>
+                        </div>
+                      </td>
+                      <td>
+                        <!-- Chart code -->
+                        <script>
+                          am4core.ready(function() {
+
+                            // Themes begin
+                            am4core.useTheme(am4themes_animated);
+                            // Themes end
+
+                            // Create chart instance
+                            var chart = am4core.create("chart1", am4charts.PieChart);
+
+                            // Add data
+                            chart.data = [ 
+                              {
+                                "rate": 33,
+                                "category": "Service",
+                                "color": am4core.color("#fec93f")
+                              }, {
+                                "rate": 33,
+                                "category": "Quality",
+                                "color": am4core.color("#f86c27")
+                              }, {
+                                "rate": 33,
+                                "category": "Price",
+                                "color": am4core.color("#8bda7c")
+                              }
+                            ];
+                            // Set inner radius
+                            chart.innerRadius = am4core.percent(50);
+
+                            // Add and configure Series
+                            var pieSeries = chart.series.push(new am4charts.PieSeries());
+                            pieSeries.dataFields.value = "rate";
+                            pieSeries.dataFields.category = "category";
+                            pieSeries.slices.template.stroke = am4core.color("#fff");
+                            pieSeries.slices.template.strokeWidth = 7;
+                            pieSeries.slices.template.strokeOpacity = 1;
+                            pieSeries.slices.template.propertyFields.fill = "color"; 
+                            pieSeries.labels.template.disabled = true;
+                            pieSeries.ticks.template.disabled = true;
+
+                            // This creates initial animation
+                            pieSeries.hiddenState.properties.opacity = 1;
+                            pieSeries.hiddenState.properties.endAngle = -90;
+                            pieSeries.hiddenState.properties.startAngle = -90;
+
+                            // Add label
+                            chart.innerRadius = 50;
+                            var label = chart.seriesContainer.createChild(am4core.Label);
+                            label.fill = am4core.color("#0580FA");
+                            label.horizontalCenter = "middle";
+                            label.verticalCenter = "bottom";
+                            label.fontSize = 24;
+                            label.text = "5.0";
+
+                            var label2 = chart.seriesContainer.createChild(am4core.Label);
+                            label2.fill = am4core.color("#0580FA");
+                            label2.horizontalCenter = "middle";
+                            label2.verticalCenter = "top";
+                            label2.fontSize = 12;
+                            label2.text = "Overall";
+                          }); // end am4core.ready()
+                        </script>
+
+                        <div id="chart1" class="rating-chart purchase-chart"></div>
+                      </td>
+                      <td><span class="label label-default requested-label text-uppercase f_l_sb t12 c_333">RFI</span><span class="label label-default requested-label text-uppercase f_l_sb t12 c_333">RFQ</span></td>
+                      <td><button class="btn btn-receive btn-center f_l_sb t14 c_8bdb75 text-center">View Quote</button><button class="btn btn-receive btn-center f_l_sb t14 c_8bdb75 text-center">View Info</button></td>
+                      <td>$5688.00</td>
+                      <td><span class="label label-default quote-status-requested f_l_sb t18 c_ff8989 text-center">Requested (Quote)</span></td>
+                      <td>
+                        <div class="row">
+                          <div class="col-12 d-flex align-items-center justify-content-center">
+                            <div class="dropdown">
+                              <button class="btn btn-action f_l_sb t18 c_0580fa dropdown-toggle" type="button" id="action-selector" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Action</button>
+                              <div class="dropdown-menu f_l_sb t18 c_333" aria-labelledby="action-selector">
+                                <a class="dropdown-item" href="#">Request for Info (RFI)</a>
+                                <a class="dropdown-item" href="#">Request for Quote (RFQ)</a>
+                                <a class="dropdown-item" href="#">Request for Proposal</a>
+                                <a class="dropdown-item" href="#">Request for Meeting</a>
+                                <a class="dropdown-item" href="#">Invite for Tender</a>
+                                <a class="dropdown-item" href="#">View Quote</a>
+                              </div>
+                            </div>
+                            <button class="btn btn-check"><i class="fas fa-check"></i></button>
+                            <button class="btn btn-close"><i class="fas fa-times"></i></button>
+                          </div>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr class="item1 child collapse multi-collapse">
+                      <td colspan="8">
+                        <table>
+                          <thead>
+                            <tr class="f_l_sb t18 c_333">
+                              <th scope="col">Preferred Choice</th>
+                              <th scope="col">Company Name</th>
+                              <th scope="col">Rating</th>
+                              <th scope="col">Requested</th>
+                              <th scope="col">Received</th>
+                              <th scope="col">Quoted Amount</th>
+                              <th scope="col">Quote Status</th>
+                              <th scope="col">Action</th>
+                            </tr>
+                          </thead>
+                          <tbody>
+                            <tr>
+                              <th scope="row"></th>
+                              <td>
+                                <div class="child-row row">
+                                  <div class="col-12">Website Design</div>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="blue-rating block f_l_sb t10 c_fffefe d-flex flex-column align-items-center justify-content-center">
+                                  <span class="rating-count">5.0</span>
+                                  <span class="rating-text">Rating</span>
+                                </div>
+                              </td>
+                              <td><span class="label label-default requested-label text-uppercase f_l_sb t12 c_333">RFI</span><span class="label label-default requested-label text-uppercase f_l_sb t12 c_333">RFQ</span></td>
+                              <td><button class="btn btn-receive btn-center f_l_sb t14 c_8bdb75 text-center">View Quote</button><button class="btn btn-receive btn-center f_l_sb t14 c_8bdb75 text-center">View Info</button></td>
+                              <td>$5688.00</td>
+                              <td><span class="label label-default quote-status-receive f_l_sb t18 c_0580fa text-center">Received</span><button class="btn quote-status-view f_l_sb t12 c_fff text-center">View Quote</button></td>
+                              <td>
+                                <div class="row">
+                                  <div class="col-12 d-flex align-items-center justify-content-center">
+                                    <div class="dropdown">
+                                      <button class="btn btn-action f_l_sb t18 c_0580fa dropdown-toggle" type="button" id="action-selector" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Action</button>
+                                      <div class="dropdown-menu f_l_sb t18 c_333" aria-labelledby="action-selector">
+                                        <a class="dropdown-item" href="#">Request for Info (RFI)</a>
+                                        <a class="dropdown-item" href="#">Request for Quote (RFQ)</a>
+                                        <a class="dropdown-item" href="#">Request for Proposal</a>
+                                        <a class="dropdown-item" href="#">Request for Meeting</a>
+                                        <a class="dropdown-item" href="#">Invite for Tender</a>
+                                        <a class="dropdown-item" href="#">View Quote</a>
+                                      </div>
+                                    </div>
+                                    <button class="btn btn-check"><i class="fas fa-check"></i></button>
+                                    <button class="btn btn-close"><i class="fas fa-times"></i></button>
+                                  </div>
+                                </div>
+                              </td>
+                            </tr>
+                            <tr>
+                              <th scope="row"></th>
+                              <td>
+                                <div class="child-row row">
+                                  <div class="col-12">Logo Design</div>
+                                </div>
+                              </td>
+                              <td>
+                                <div class="blue-rating block f_l_sb t10 c_fffefe d-flex flex-column align-items-center justify-content-center">
+                                  <span class="rating-count">5.0</span>
+                                  <span class="rating-text">Rating</span>
+                                </div>
+                              </td>
+                              <td><span class="label label-default requested-label text-uppercase f_l_sb t12 c_333">RFI</span><span class="label label-default requested-label text-uppercase f_l_sb t12 c_333">RFQ</span></td>
+                              <td><button class="btn btn-receive btn-center f_l_sb t14 c_8bdb75 text-center">View Quote</button></td>
+                              <td>$5688.00</td>
+                              <td><span class="label label-default quote-status-confirmed f_l_sb t18 c_6fd253 text-center">Confirmed</span></td>
+                              <td>
+                                <div class="row">
+                                  <div class="col-12 d-flex align-items-center justify-content-center">
+                                    <div class="dropdown">
+                                      <button class="btn btn-action f_l_sb t18 c_0580fa dropdown-toggle" type="button" id="action-selector" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Action</button>
+                                      <div class="dropdown-menu f_l_sb t18 c_333" aria-labelledby="action-selector">
+                                        <a class="dropdown-item" href="#">Request for Info (RFI)</a>
+                                        <a class="dropdown-item" href="#">Request for Quote (RFQ)</a>
+                                        <a class="dropdown-item" href="#">Request for Proposal</a>
+                                        <a class="dropdown-item" href="#">Request for Meeting</a>
+                                        <a class="dropdown-item" href="#">Invite for Tender</a>
+                                        <a class="dropdown-item" href="#">View Quote</a>
+                                      </div>
+                                    </div>
+                                    <button class="btn btn-check"><i class="fas fa-check"></i></button>
+                                    <button class="btn btn-close"><i class="fas fa-times"></i></button>
+                                  </div>
+                                </div>
+                              </td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </td>
+                    </tr>
+                    <tr class="item2 item">
+                      <th scope="row">
+                        <button class="btn btn-primary btn-collapsible" type="button" data-toggle="collapse" data-target=".item2.child" aria-expanded="false" aria-controls="child"><i class="fas fa-bars"></i></button>2
+                      </th>
+                      <td>
+                        <div class="company-row row">
+                          <div class="col-12">J2 Media Solutions Pte Ltd</div>
+                          <div class="company-icons col-12">
+                            <i class="fas fa-star"><span class="f_l_sb t12 c_fff">Shortlisted</span></i>
+                            <i class="fas fa-circle"><span class="f_l_sb t12 c_fff">Beco Verified</span></i>
+                            <i class="fas fa-arrow-down gray-text"><span class="f_l_sb t12 c_fff">Brochure</span></i>
+                            <i class="fas fa-search search-text"><span class="f_l_sb t12 c_fff">Interesting Items 2</span></i>
+                          </div>
+                        </div>
+                      </td>
+                      <td>
+                        <!-- Chart code -->
+                        <script>
+                          am4core.ready(function() {
+
+                            // Themes begin
+                            am4core.useTheme(am4themes_animated);
+                            // Themes end
+
+                            // Create chart instance
+                            var chart = am4core.create("chart2", am4charts.PieChart);
+
+                            // Add data
+                            chart.data = [ 
+                              {
+                                "rate": 33,
+                                "category": "Service",
+                                "color": am4core.color("#fec93f")
+                              }, {
+                                "rate": 33,
+                                "category": "Quality",
+                                "color": am4core.color("#f86c27")
+                              }, {
+                                "rate": 33,
+                                "category": "Price",
+                                "color": am4core.color("#8bda7c")
+                              }
+                            ];
+                            // Set inner radius
+                            chart.innerRadius = am4core.percent(50);
+
+                            // Add and configure Series
+                            var pieSeries = chart.series.push(new am4charts.PieSeries());
+                            pieSeries.dataFields.value = "rate";
+                            pieSeries.dataFields.category = "category";
+                            pieSeries.slices.template.stroke = am4core.color("#fff");
+                            pieSeries.slices.template.strokeWidth = 7;
+                            pieSeries.slices.template.strokeOpacity = 1;
+                            pieSeries.slices.template.propertyFields.fill = "color"; 
+                            pieSeries.labels.template.disabled = true;
+                            pieSeries.ticks.template.disabled = true;
+
+                            // This creates initial animation
+                            pieSeries.hiddenState.properties.opacity = 1;
+                            pieSeries.hiddenState.properties.endAngle = -90;
+                            pieSeries.hiddenState.properties.startAngle = -90;
+
+                            // Add label
+                            chart.innerRadius = 50;
+                            var label = chart.seriesContainer.createChild(am4core.Label);
+                            label.fill = am4core.color("#0580FA");
+                            label.horizontalCenter = "middle";
+                            label.verticalCenter = "bottom";
+                            label.fontSize = 24;
+                            label.text = "5.0";
+
+                            var label2 = chart.seriesContainer.createChild(am4core.Label);
+                            label2.fill = am4core.color("#0580FA");
+                            label2.horizontalCenter = "middle";
+                            label2.verticalCenter = "top";
+                            label2.fontSize = 12;
+                            label2.text = "Overall";
+                          }); // end am4core.ready()
+                        </script>
+                        <div id="chart2" class="rating-chart purchase-chart"></div>
+                      </td>
+                      <td><span class="label label-default requested-label text-uppercase f_l_sb t12 c_333">RFI</span><span class="label label-default requested-label text-uppercase f_l_sb t12 c_333">RFQ</span></td>
+                      <td><button class="btn btn-receive btn-center f_l_sb t14 c_8bdb75 text-center">View Quote</button><button class="btn btn-receive btn-center f_l_sb t14 c_8bdb75 text-center">View Info</button></td>
+                      <td>$5688.00</td>
+                      <td><span class="label label-default quote-status-requested f_l_sb t18 c_ff8989 text-center">Requested (Quote)</span></td>
+                      <td>
+                        <div class="row">
+                          <div class="col-12 d-flex align-items-center justify-content-center">
+                            <div class="dropdown">
+                              <button class="btn btn-action f_l_sb t18 c_0580fa dropdown-toggle" type="button" id="action-selector" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Action</button>
+                              <div class="dropdown-menu f_l_sb t18 c_333" aria-labelledby="action-selector">
+                                <a class="dropdown-item" href="#">Request for Info (RFI)</a>
+                                <a class="dropdown-item" href="#">Request for Quote (RFQ)</a>
+                                <a class="dropdown-item" href="#">Request for Proposal</a>
+                                <a class="dropdown-item" href="#">Request for Meeting</a>
+                                <a class="dropdown-item" href="#">Invite for Tender</a>
+                                <a class="dropdown-item" href="#">View Quote</a>
+                              </div>
+                            </div>
+                            <button class="btn btn-check"><i class="fas fa-check"></i></button>
+                            <button class="btn btn-close"><i class="fas fa-times"></i></button>
+                          </div>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr class="item3 item">
+                      <th scope="row">
+                        <button class="btn btn-primary btn-collapsible" type="button" data-toggle="collapse" data-target=".item3.child" aria-expanded="false" aria-controls="child"><i class="fas fa-bars"></i></button>3
+                      </th>
+                      <td>
+                        <div class="company-row row">
+                          <div class="col-12">J2 Media Solutions Pte Ltd</div>
+                          <div class="company-icons col-12">
+                            <i class="fas fa-star"><span class="f_l_sb t12 c_fff">Shortlisted</span></i>
+                            <i class="fas fa-circle"><span class="f_l_sb t12 c_fff">Beco Verified</span></i>
+                            <i class="fas fa-arrow-down gray-text"><span class="f_l_sb t12 c_fff">Brochure</span></i>
+                            <i class="fas fa-search search-text"><span class="f_l_sb t12 c_fff">Interesting Items 2</span></i>
+                          </div>
+                        </div>
+                      </td>
+                      <td>
+                        <!-- Chart code -->
+                        <script>
+                          am4core.ready(function() {
+
+                            // Themes begin
+                            am4core.useTheme(am4themes_animated);
+                            // Themes end
+
+                            // Create chart instance
+                            var chart = am4core.create("chart3", am4charts.PieChart);
+
+                            // Add data
+                            chart.data = [ 
+                              {
+                                "rate": 33,
+                                "category": "Service",
+                                "color": am4core.color("#fec93f")
+                              }, {
+                                "rate": 33,
+                                "category": "Quality",
+                                "color": am4core.color("#f86c27")
+                              }, {
+                                "rate": 33,
+                                "category": "Price",
+                                "color": am4core.color("#8bda7c")
+                              }
+                            ];
+                            // Set inner radius
+                            chart.innerRadius = am4core.percent(50);
+
+                            // Add and configure Series
+                            var pieSeries = chart.series.push(new am4charts.PieSeries());
+                            pieSeries.dataFields.value = "rate";
+                            pieSeries.dataFields.category = "category";
+                            pieSeries.slices.template.stroke = am4core.color("#fff");
+                            pieSeries.slices.template.strokeWidth = 7;
+                            pieSeries.slices.template.strokeOpacity = 1;
+                            pieSeries.slices.template.propertyFields.fill = "color"; 
+                            pieSeries.labels.template.disabled = true;
+                            pieSeries.ticks.template.disabled = true;
+
+                            // This creates initial animation
+                            pieSeries.hiddenState.properties.opacity = 1;
+                            pieSeries.hiddenState.properties.endAngle = -90;
+                            pieSeries.hiddenState.properties.startAngle = -90;
+
+                            // Add label
+                            chart.innerRadius = 50;
+                            var label = chart.seriesContainer.createChild(am4core.Label);
+                            label.fill = am4core.color("#0580FA");
+                            label.horizontalCenter = "middle";
+                            label.verticalCenter = "bottom";
+                            label.fontSize = 24;
+                            label.text = "5.0";
+
+                            var label2 = chart.seriesContainer.createChild(am4core.Label);
+                            label2.fill = am4core.color("#0580FA");
+                            label2.horizontalCenter = "middle";
+                            label2.verticalCenter = "top";
+                            label2.fontSize = 12;
+                            label2.text = "Overall";
+                          }); // end am4core.ready()
+                        </script>
+                        <div id="chart3" class="rating-chart purchase-chart"></div>
+                      </td>
+                      <td><span class="label label-default requested-label text-uppercase f_l_sb t12 c_333">RFI</span><span class="label label-default requested-label text-uppercase f_l_sb t12 c_333">RFQ</span></td>
+                      <td><button class="btn btn-receive btn-center f_l_sb t14 c_8bdb75 text-center">View Quote</button><button class="btn btn-receive btn-center f_l_sb t14 c_8bdb75 text-center">View Info</button></td>
+                      <td>$5688.00</td>
+                      <td><span class="label label-default quote-status-requested f_l_sb t18 c_ff8989 text-center">Requested (Quote)</span></td>
+                      <td>
+                        <div class="row">
+                          <div class="col-12 d-flex align-items-center justify-content-center">
+                            <div class="dropdown">
+                              <button class="btn btn-action f_l_sb t18 c_0580fa dropdown-toggle" type="button" id="action-selector" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Action</button>
+                              <div class="dropdown-menu f_l_sb t18 c_333" aria-labelledby="action-selector">
+                                <a class="dropdown-item" href="#">Request for Info (RFI)</a>
+                                <a class="dropdown-item" href="#">Request for Quote (RFQ)</a>
+                                <a class="dropdown-item" href="#">Request for Proposal</a>
+                                <a class="dropdown-item" href="#">Request for Meeting</a>
+                                <a class="dropdown-item" href="#">Invite for Tender</a>
+                                <a class="dropdown-item" href="#">View Quote</a>
+                              </div>
+                            </div>
+                            <button class="btn btn-check"><i class="fas fa-check"></i></button>
+                            <button class="btn btn-close"><i class="fas fa-times"></i></button>
+                          </div>
+                        </div>
+                      </td>
+                    </tr>
+                    <tr class="item4 item">
+                      <th scope="row">
+                        <button class="btn btn-primary btn-collapsible" type="button" data-toggle="collapse" data-target=".item4.child" aria-expanded="false" aria-controls="child"><i class="fas fa-bars"></i></button>4
+                      </th>
+                      <td>
+                        <div class="company-row row">
+                          <div class="col-12">J2 Media Solutions Pte Ltd</div>
+                          <div class="company-icons col-12">
+                            <i class="fas fa-star"><span class="f_l_sb t12 c_fff">Shortlisted</span></i>
+                            <i class="fas fa-circle"><span class="f_l_sb t12 c_fff">Beco Verified</span></i>
+                            <i class="fas fa-arrow-down gray-text"><span class="f_l_sb t12 c_fff">Brochure</span></i>
+                            <i class="fas fa-search search-text"><span class="f_l_sb t12 c_fff">Interesting Items 2</span></i>
+                          </div>
+                        </div>
+                      </td>
+                      <td>
+                        <!-- Chart code -->
+                        <script>
+                          am4core.ready(function() {
+
+                            // Themes begin
+                            am4core.useTheme(am4themes_animated);
+                            // Themes end
+
+                            // Create chart instance
+                            var chart = am4core.create("chart4", am4charts.PieChart);
+
+                            // Add data
+                            chart.data = [ 
+                              {
+                                "rate": 33,
+                                "category": "Service",
+                                "color": am4core.color("#fec93f")
+                              }, {
+                                "rate": 33,
+                                "category": "Quality",
+                                "color": am4core.color("#f86c27")
+                              }, {
+                                "rate": 33,
+                                "category": "Price",
+                                "color": am4core.color("#8bda7c")
+                              }
+                            ];
+                            // Set inner radius
+                            chart.innerRadius = am4core.percent(50);
+
+                            // Add and configure Series
+                            var pieSeries = chart.series.push(new am4charts.PieSeries());
+                            pieSeries.dataFields.value = "rate";
+                            pieSeries.dataFields.category = "category";
+                            pieSeries.slices.template.stroke = am4core.color("#fff");
+                            pieSeries.slices.template.strokeWidth = 7;
+                            pieSeries.slices.template.strokeOpacity = 1;
+                            pieSeries.slices.template.propertyFields.fill = "color"; 
+                            pieSeries.labels.template.disabled = true;
+                            pieSeries.ticks.template.disabled = true;
+
+                            // This creates initial animation
+                            pieSeries.hiddenState.properties.opacity = 1;
+                            pieSeries.hiddenState.properties.endAngle = -90;
+                            pieSeries.hiddenState.properties.startAngle = -90;
+
+                            // Add label
+                            chart.innerRadius = 50;
+                            var label = chart.seriesContainer.createChild(am4core.Label);
+                            label.fill = am4core.color("#0580FA");
+                            label.horizontalCenter = "middle";
+                            label.verticalCenter = "bottom";
+                            label.fontSize = 24;
+                            label.text = "5.0";
+
+                            var label2 = chart.seriesContainer.createChild(am4core.Label);
+                            label2.fill = am4core.color("#0580FA");
+                            label2.horizontalCenter = "middle";
+                            label2.verticalCenter = "top";
+                            label2.fontSize = 12;
+                            label2.text = "Overall";
+                          }); // end am4core.ready()
+                        </script>
+                        <div id="chart4" class="rating-chart purchase-chart"></div>
+                      </td>
+                      <td><span class="label label-default requested-label text-uppercase f_l_sb t12 c_333">RFI</span><span class="label label-default requested-label text-uppercase f_l_sb t12 c_333">RFQ</span></td>
+                      <td><button class="btn btn-receive btn-center f_l_sb t14 c_8bdb75 text-center">View Quote</button><button class="btn btn-receive btn-center f_l_sb t14 c_8bdb75 text-center">View Info</button></td>
+                      <td>$5688.00</td>
+                      <td><span class="label label-default quote-status-requested f_l_sb t18 c_ff8989 text-center">Requested (Quote)</span></td>
+                      <td>
+                        <div class="row">
+                          <div class="col-12 d-flex align-items-center justify-content-center">
+                            <div class="dropdown">
+                              <button class="btn btn-action f_l_sb t18 c_0580fa dropdown-toggle" type="button" id="action-selector" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Action</button>
+                              <div class="dropdown-menu f_l_sb t18 c_333" aria-labelledby="action-selector">
+                                <a class="dropdown-item" href="#">Request for Info (RFI)</a>
+                                <a class="dropdown-item" href="#">Request for Quote (RFQ)</a>
+                                <a class="dropdown-item" href="#">Request for Proposal</a>
+                                <a class="dropdown-item" href="#">Request for Meeting</a>
+                                <a class="dropdown-item" href="#">Invite for Tender</a>
+                                <a class="dropdown-item" href="#">View Quote</a>
+                              </div>
+                            </div>
+                            <button class="btn btn-check"><i class="fas fa-check"></i></button>
+                            <button class="btn btn-close"><i class="fas fa-times"></i></button>
+                          </div>
+                        </div>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <div class="mobile-view d-block d-sm-none">
+                <table class="table-responsive">
+                  <tbody class="continer-fluid d-block">
+                    <tr class="row no-gutters">
+                      <td class="col-12">
+                        <a href="company-page.html" class="row-item row">
+                          <div class="col-1 left d-flex flex-column align-items-center justify-content-center">
+                            <i class="fas fa-bars"></i>
+                          </div>
+                          <div class="col-9 center">
+                            <h6 class="text f_l_r t12 c_595959">Requested (Quote)</h6>
+                            <h4 class="title f_l_b t18 c_333">J2 Media Solutions PTE LTD</h4>
+                            <h5 class="price f_l_b 18 c_0080fe">$ 5688.00</h5>
+                          </div>
+                          <div class="col-2 right d-flex flex-column align-items-center justify-content-center">
+                            <i class="fas fa-chevron-right"></i>
+                          </div>
+                        </a>
+                      </td>
+                    </tr>
+                    <tr class="row no-gutters">
+                      <td class="col-12">
+                        <a href="product-details.html" class="row-item row">
+                          <div class="col-1 left d-flex flex-column align-items-center justify-content-center">
+                            <i class="fas fa-bars"></i>
+                          </div>
+                          <div class="col-9 center">
+                            <h6 class="text f_l_r t12 c_595959">Requested (Quote)</h6>
+                            <h4 class="title f_l_b t18 c_333">J2 Media Solutions PTE LTD</h4>
+                            <h5 class="price f_l_b 18 c_0080fe">$ 5688.00</h5>
+                          </div>
+                          <div class="col-2 right d-flex flex-column align-items-center justify-content-center">
+                            <i class="fas fa-chevron-right"></i>
+                          </div>
+                        </a>
+                      </td>
+                    </tr>
+                    <tr class="row no-gutters">
+                      <td class="col-12">
+                        <a href="product-details.html" class="row-item row">
+                          <div class="col-1 left d-flex flex-column align-items-center justify-content-center">
+                            <i class="fas fa-bars"></i>
+                          </div>
+                          <div class="col-9 center">
+                            <h6 class="text f_l_r t12 c_595959">Requested (Quote)</h6>
+                            <h4 class="title f_l_b t18 c_333">J2 Media Solutions PTE LTD</h4>
+                            <h5 class="price f_l_b 18 c_0080fe">$ 5688.00</h5>
+                          </div>
+                          <div class="col-2 right d-flex flex-column align-items-center justify-content-center">
+                            <i class="fas fa-chevron-right"></i>
+                          </div>
+                        </a>
+                      </td>
+                    </tr>
+                    <tr class="row no-gutters">
+                      <td class="col-12">
+                        <a href="company-page.html" class="row-item row">
+                          <div class="col-1 left d-flex flex-column align-items-center justify-content-center">
+                            <i class="fas fa-bars"></i>
+                          </div>
+                          <div class="col-9 center">
+                            <h6 class="text f_l_r t12 c_595959">Requested (Quote)</h6>
+                            <h4 class="title f_l_b t18 c_333">J2 Media Solutions PTE LTD</h4>
+                            <h5 class="price f_l_b 18 c_0080fe">$ 5688.00</h5>
+                          </div>
+                          <div class="col-2 right d-flex flex-column align-items-center justify-content-center">
+                            <i class="fas fa-chevron-right"></i>
+                          </div>
+                        </a>
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <footer class="container-fluid">
+      <div class="row b_footerbg">
+        <div class="container">
+          <div class="row">
+            <div class="col-12 bottom text-center text-sm-left">
+              <div class="row">
+                <div class="col-12 col-sm-6 col-md-4 col-lg-4 f_l_r t14 c_333">
+                  <h5 class="subtitle f_l_b t16 c_333">Marketplace</h5>
+                  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed magna elit, semper tincidunt dignissim sit amet, gravida auctor sapien. Aenean condimentum condimentum ex sed tincidunt.</p>
+                </div>
+                <div class="col-12 col-sm-6 col-md-2 col-lg-2">
+                  <h5 class="subtitle f_l_b t16 c_333">Navigation</h5>
+                  <ul class="list list-unstyled f_l_r t14 c_333">
+                    <li><a href="#" class="link">About Us</a></li>
+                    <li><a href="#" class="link">Private Policy</a></li>
+                    <li><a href="#" class="link">License</a></li>
+                    <li><a href="#" class="link">Affiliate</a></li>
+                    <li><a href="#" class="link">Market API</a></li>
+                    <li><a href="#" class="link">Career</a></li>
+                    <li><a href="#" class="link">Blog</a></li>
+                  </ul>
+                </div>
+                <div class="col-12 col-sm-6 col-md-2 col-lg-2">
+                  <h5 class="subtitle f_l_b t16 c_333">Customer Service</h5>
+                  <ul class="list list-unstyled f_l_r t14 c_333">
+                    <li><a href="#" class="link">Community</a></li>
+                    <li><a href="#" class="link">Forum</a></li>
+                    <li><a href="#" class="link">Trademark</a></li>
+                    <li><a href="#" class="link">Business</a></li>
+                    <li><a href="#" class="link">Track Order</a></li>
+                    <li><a href="#" class="link">Terms</a></li>
+                    <li><a href="#" class="link">Help Center</a></li>
+                  </ul>
+                </div>
+                <div class="col-12 col-sm-6 col-md-4 col-lg-4">
+                  <h5 class="subtitle f_l_b t16 c_333">Contact Us</h5>
+                  <ul class="list contact-list list-unstyled">
+                    <li><i class="fas fa-map-marker-alt c_fff"></i>123 Street Name, City Name, Singapore</li>
+                    <li><i class="fas fa-phone c_fff"></i><a href="tel:6578960987" class="link">+65 7896 0987</a></li>
+                    <li><i class="fas fa-fax c_fff"></i><a href="tel:6578960987" class="link">+65 7896 0987</a></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="row copyright">
+          <div class="container">
+            <div class="row">
+              <div class="col-12 f_l_r t14">
+                <p>All prices are in SGD.</p>
+                <p>&copy; 2020 Marketplace. Trademarks and brands are the property of their respective owners.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </footer>
+
+    <div class="form-popup" id="signupForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <button class="btn btn-close" onclick="closeSignUpForm()"><i class="far fa-times-circle"></i></button>
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <h4 class="title f_l_bl t32 c_222 text-center">Welcome! Let's create your profile</h4>
+                <p>Let others get to know you better! You can do these later.</p>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <input type="email" class="form-control f_l_i t14 c_333" placeholder="Email" value="" />
+              </div>
+              <div class="col-12">
+                <input type="password" class="form-control f_l_i t14 c_333" placeholder="Password" value="" />
+              </div>
+              <div class="col-12">
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Contact Person Name" value="" />
+              </div>
+              <div class="col-12">
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Contact No." value="" />
+              </div>
+              <div class="col-12">
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Company Name" value="" />
+              </div>
+              <div class="col-12">
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Registered Business No." value="" />
+              </div>
+              <div class="col-12 d-none">
+                <input type="hidden" class="form-control userType f_l_i t14 c_333" value="" />
+              </div>
+              <div class="col-12">
+                <button onclick="openWelcomeForm()" class="btn btn-continue btn-center f_l_bl t12 c_fff text-center text-uppercase d-flex flex-row align-items-center justify-content-center">Continue</button>
+              </div>
+            </div>
+            <div class="row footer">
+              <div class="col-12 f_l_r t14 c_717171 text-center">
+                <p>By continuing, you acknowledge that you accept JobStreet's <a class="link f_l_b t14 c_0080fe">Privacy Policy</a> and <a class="link f_l_b t14 c_0080fe">Terms & Conditions</a></p>
+              </div>
+              <div class="col-12 f_l_b t14 c_0080fe">
+                <p>Already a member? <a class="link text-center f_l_b t14 c_0080fe">Log in</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="welcomeForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <button class="btn btn-close" onclick="closeWelcomeForm()"><i class="far fa-times-circle"></i></button>
+          <div class="container-fluid">
+            <div class="row body f_l_r t20 c_333">
+              <div class="col-12 d-flex align-items-center justify-content-center">
+                <ul class="nav nav-tabs" id="signupTab" role="tablist">
+                  <li class="nav-item">
+                    <a class="nav-link active" id="welcome-tab" data-toggle="tab" href="#welcome" role="tab" aria-controls="home" aria-selected="true"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" id="automotive-tab" data-toggle="tab" href="#automotive" role="tab" aria-controls="automotive" aria-selected="false"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" id="business-tab" data-toggle="tab" href="#business" role="tab" aria-controls="business" aria-selected="false"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" id="categories-tab" data-toggle="tab" href="#categories" role="tab" aria-controls="categories" aria-selected="false"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" id="industrial-tab" data-toggle="tab" href="#industrial" role="tab" aria-controls="industrial" aria-selected="false"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" id="medical-tab" data-toggle="tab" href="#medical" role="tab" aria-controls="medical" aria-selected="false"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" id="office-tab" data-toggle="tab" href="#office" role="tab" aria-controls="office" aria-selected="false"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" id="confirmation-tab" data-toggle="tab" href="#confirmation" role="tab" aria-controls="confirmation" aria-selected="false"></a>
+                  </li>
+                </ul>
+              </div>
+              <div class="tab-content col-12" id="myTabContent">
+                <div class="tab-pane fade show active" id="welcome" role="tabpanel" aria-labelledby="welcome-tab">
+                  <div class="col-12">
+                    <div class="text-center block">
+                      <img src="assets/images/signup-welcome-picture.png" class="rounded" alt="Welcome">
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <p class="email f_l_r t16 c_333 text-center">emailaddress@company.com</p>
+                    <h4 class="title f_l_bl t32 c_222 text-center">Welcome to <span class="c_0080fe">Beco Marketplace</span> Demi! <button class="btn btn-edit" onclick="openSignUpForm()"><i class="fas fa-pencil-alt"></i></button></h4>
+                  </div>
+                  <div class="col-12 f_l_r t20 c_333">
+                    <p>Finish setting up your profile to save ideas, get personalized recommendations and more.</p>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-next f_l_b t12 c_fff text-uppercase" onclick="openAutomotiveTab()">Next</button>
+                  </div>
+                  <div class="col-12">
+                    <div class="custom-control custom-checkbox asSeller d-flex flex-row align-items-center justify-content-center">
+                      <input type="checkbox" class="custom-control-input" id="asSeller">
+                      <label class="custom-control-label f_l_r t14 c_333" for="asSeller">Sign me up as a Beco Seller</label>
+                    </div>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="automotive" role="tabpanel" aria-labelledby="automotive-tab">
+                  <div class="col-12 d-flex justify-content-center">
+                    <ul class="list-inline list-unstyled bread f_l_r t10 c_7fbffe">
+                      <li class="list-inline-item"><a href="#" class="link" onclick="openWelcomeForm()">Main</a></li>
+                      <li class="list-inline-item active">Automotive</li>
+                    </ul> 
+                  </div>
+                  <div class="col-12">
+                    <h4 class="title f_l_bl t32 c_222 text-center">Select your business industry</h4>
+                  </div>
+                  <div class="col-12 d-flex align-items-center justify-content-center">
+                    <div class="search-field float-left collapse" id="searchbar">
+                      <div class="input-group">
+                        <input type="text" class="form-control f_l_r t16 c_222" aria-label="Im looking for..." placeholder="Im looking for...">
+                        <div class="input-group-append">
+                          <button class="btn btn-search btn-outline-secondary" type="button"><i class="fas fa-search"></i></button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-block radio-select row">
+                      <div class="col-12">
+                        <ul class="list-unstyled list-inline cat-list">
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="rental">
+                              <img src="assets/images/automotive1.png" alt="Industrial">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Rental</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="car and boat dealer">
+                              <img src="assets/images/automotive2.png" alt="Business">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Car & Boat Dealer</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="maintenance boats">
+                              <img src="assets/images/automotive3.png" alt="Automotive">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Maintenance Boats</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="performance cosmetics and grooming">
+                              <img src="assets/images/automotive4.png" alt="Medical">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Performance Cosmetic & Grooming</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="accessories and spare parts">
+                              <img src="assets/images/automotive5.png" alt="COnsumer">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Accessories & Spare Parts</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="heavy vehicles">
+                              <img src="assets/images/automotive6.png" alt="COnsumer">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Heavy Vehicles</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="motorcycle">
+                              <img src="assets/images/automotive7.png" alt="COnsumer">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Motorcycle</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="general information">
+                              <img src="assets/images/automotive8.png" alt="COnsumer">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">General Information</span>
+                            </label>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-next f_l_bl t12 c_fff text-uppercase" onclick="openBusinessTab()">Next</button>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="business" role="tabpanel" aria-labelledby="business-tab">
+                  <div class="col-12 d-flex justify-content-center">
+                    <ul class="list-inline list-unstyled bread f_l_r t10 c_7fbffe">
+                      <li class="list-inline-item"><a href="#" class="link" onclick="openWelcomeForm()">Main</a></li>
+                      <li class="list-inline-item active">Business</li>
+                    </ul> 
+                  </div>
+                  <div class="col-12">
+                    <h4 class="title f_l_bl t32 c_222 text-center">Select your business industry</h4>
+                  </div>
+                  <div class="col-12 d-flex align-items-center justify-content-center">
+                    <div class="search-field float-left collapse" id="searchbar">
+                      <div class="input-group">
+                        <input type="text" class="form-control f_l_r t16 c_222" aria-label="Im looking for..." placeholder="Im looking for...">
+                        <div class="input-group-append">
+                          <button class="btn btn-search btn-outline-secondary" type="button"><i class="fas fa-search"></i></button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-block radio-select row">
+                      <div class="col-12">
+                        <ul class="list-unstyled list-inline cat-list">
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="business" value="business and finance">
+                              <img src="assets/images/business1.png" alt="Supplies">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Business & Finance</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="business" value="computers and gadgets">
+                              <img src="assets/images/business2.png" alt="Web Related">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Computers & Gadgets</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="business" value="investment and insurance">
+                              <img src="assets/images/business3.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Investment & Insurance</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="business" value="administration ad software">
+                              <img src="assets/images/business4.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Administration & Software</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="business" value="organization and consultants">
+                              <img src="assets/images/business5.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Organization & Consultants</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="business" value="real estate and marketing">
+                              <img src="assets/images/business6.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Real Estate & Marketing</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="business" value="services and consultants">
+                              <img src="assets/images/business7.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Services & Consultants</span>
+                            </label>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-next f_l_bl t12 c_fff text-uppercase" onclick="openCategoriesTab()">Next</button>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="categories" role="tabpanel" aria-labelledby="categories-tab">
+                  <div class="col-12 d-flex justify-content-center">
+                    <ul class="list-inline list-unstyled bread f_l_r t10 c_7fbffe">
+                      <li class="list-inline-item"><a href="#" class="link" onclick="openWelcomeForm()">Main</a></li>
+                      <li class="list-inline-item active">Categories</li>
+                    </ul> 
+                  </div>
+                  <div class="col-12">
+                    <h4 class="title f_l_bl t32 c_222 text-center">Select your business industry</h4>
+                  </div>
+                  <div class="col-12 d-flex align-items-center justify-content-center">
+                    <div class="search-field float-left collapse" id="searchbar">
+                      <div class="input-group">
+                        <input type="text" class="form-control f_l_r t16 c_222" aria-label="Im looking for..." placeholder="Im looking for...">
+                        <div class="input-group-append">
+                          <button class="btn btn-search btn-outline-secondary" type="button"><i class="fas fa-search"></i></button>
+                        </div>
+                      </div>
+                    </div>
+                  </div> 
+                  <div class="col-12">
+                    <div class="form-block radio-select row">
+                      <div class="col-12">
+                        <ul class="list-unstyled list-inline cat-list">
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="categories" value="industrial">
+                              <img src="assets/images/categories1.png" alt="Supplies">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Industrial</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="categories" value="business">
+                              <img src="assets/images/categories2.png" alt="Web Related">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Business</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="categories" value="automotive">
+                              <img src="assets/images/categories3.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Automotive</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="categories" value="medical">
+                              <img src="assets/images/categories4.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Medical</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="categories" value="consumer">
+                              <img src="assets/images/categories5.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Consumer</span>
+                            </label>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-next f_l_bl t12 c_fff text-uppercase" onclick="openIndustrialTab()">Next</button>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="industrial" role="tabpanel" aria-labelledby="industrial-tab">
+                  <div class="col-12 d-flex justify-content-center">
+                    <ul class="list-inline list-unstyled bread f_l_r t10 c_7fbffe">
+                      <li class="list-inline-item"><a href="#" class="link" onclick="openWelcomeForm()">Main</a></li>
+                      <li class="list-inline-item active">Industrial</li>
+                    </ul> 
+                  </div>
+                  <div class="col-12">
+                    <h4 class="title f_l_bl t32 c_222 text-center">Select your business industry</h4>
+                  </div>
+                  <div class="col-12 d-flex align-items-center justify-content-center">
+                    <div class="search-field float-left collapse" id="searchbar">
+                      <div class="input-group">
+                        <input type="text" class="form-control f_l_r t16 c_222" aria-label="Im looking for..." placeholder="Im looking for...">
+                        <div class="input-group-append">
+                          <button class="btn btn-search btn-outline-secondary" type="button"><i class="fas fa-search"></i></button>
+                        </div>
+                      </div>
+                    </div>
+                  </div> 
+                  <div class="col-12">
+                    <div class="form-block radio-select row">
+                      <div class="col-12">
+                        <ul class="list-unstyled list-inline cat-list">
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="industrial" value="building and construction">
+                              <img src="assets/images/industrial1.png" alt="Supplies">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Building & COnstruction</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="industrial" value="industrial equipment and supplies">
+                              <img src="assets/images/industrial2.png" alt="Web Related">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Industrial Equipment & Supplies</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="industrial" value="commercial equipment and supplies">
+                              <img src="assets/images/industrial3.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Commercial Equipment & Supplies</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="industrial" value="mechanical and electrical">
+                              <img src="assets/images/industrial4.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Mechanical & Electrical</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="industrial" value="marine and chemical">
+                              <img src="assets/images/industrial5.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Marine & Chemicals</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="industrial" value="transport and logistics">
+                              <img src="assets/images/industrial6.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Transport & Logistics</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="industrial" value="life sciences and professional">
+                              <img src="assets/images/industrial7.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Life Sciences & Professional Services</span>
+                            </label>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-next f_l_bl t12 c_fff text-uppercase" onclick="openMedicalTab()">Next</button>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="medical" role="tabpanel" aria-labelledby="medical-tab">
+                  <div class="col-12 d-flex justify-content-center">
+                    <ul class="list-inline list-unstyled bread f_l_r t10 c_7fbffe">
+                      <li class="list-inline-item"><a href="#" class="link" onclick="openWelcomeForm()">Main</a></li>
+                      <li class="list-inline-item active">Medical</li>
+                    </ul> 
+                  </div>
+                  <div class="col-12">
+                    <h4 class="title f_l_bl t32 c_222 text-center">Select your business industry</h4>
+                  </div>
+                  <div class="col-12 d-flex align-items-center justify-content-center">
+                    <div class="search-field float-left collapse" id="searchbar">
+                      <div class="input-group">
+                        <input type="text" class="form-control f_l_r t16 c_222" aria-label="Im looking for..." placeholder="Im looking for...">
+                        <div class="input-group-append">
+                          <button class="btn btn-search btn-outline-secondary" type="button"><i class="fas fa-search"></i></button>
+                        </div>
+                      </div>
+                    </div>
+                  </div> 
+                  <div class="col-12">
+                    <div class="form-block radio-select row">
+                      <div class="col-12">
+                        <ul class="list-unstyled list-inline cat-list">
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="medical equipment">
+                              <img src="assets/images/medical1.png" alt="Supplies">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Medical Equipment</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="products">
+                              <img src="assets/images/medical2.png" alt="Web Related">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Products</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="medical information">
+                              <img src="assets/images/medical3.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Medical Information</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="anesthesiology">
+                              <img src="assets/images/medical4.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Anesthesiology</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="cardiology">
+                              <img src="assets/images/medical5.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Cardiology</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="dentistry">
+                              <img src="assets/images/medical6.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Dentistry</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="dermatology">
+                              <img src="assets/images/medical7.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Dermatology</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="diagnostic radiology">
+                              <img src="assets/images/medical8.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Diagnostic Radiology</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="ear, nose and throat">
+                              <img src="assets/images/medical9.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Ear, Nose & Throat</span>
+                            </label>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-next f_l_bl t12 c_fff text-uppercase" onclick="openOfficeTab()">Next</button>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="office" role="tabpanel" aria-labelledby="office-tab">
+                  <div class="col-12 d-flex justify-content-center">
+                    <ul class="list-inline list-unstyled bread f_l_r t10 c_7fbffe">
+                      <li class="list-inline-item"><a href="#" class="link" onclick="openWelcomeForm()">Main</a></li>
+                      <li class="list-inline-item active">Office</li>
+                    </ul> 
+                  </div>
+                  <div class="col-12">
+                    <h4 class="title f_l_bl t32 c_222 text-center">Select your business industry</h4>
+                  </div>
+                  <div class="col-12 d-flex align-items-center justify-content-center">
+                    <div class="search-field float-left collapse" id="searchbar">
+                      <div class="input-group">
+                        <input type="text" class="form-control f_l_r t16 c_222" aria-label="Im looking for..." placeholder="Im looking for...">
+                        <div class="input-group-append">
+                          <button class="btn btn-search btn-outline-secondary" type="button"><i class="fas fa-search"></i></button>
+                        </div>
+                      </div>
+                    </div>
+                  </div> 
+                  <div class="col-12">
+                    <div class="form-block radio-select row">
+                      <div class="col-12">
+                        <ul class="list-unstyled list-inline cat-list">
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="office" value="cleaning">
+                              <img src="assets/images/office1.png" alt="Supplies">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Cleaning</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="office" value="repair">
+                              <img src="assets/images/office2.png" alt="Web Related">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Repair</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="office" value="renovations">
+                              <img src="assets/images/office3.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Renovations</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="office" value="movers">
+                              <img src="assets/images/office4.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Movers</span>
+                            </label>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-next f_l_bl t12 c_fff text-uppercase" onclick="openConfirmationTab()">Next</button>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="confirmation" role="tabpanel" aria-labelledby="confirmation-tab">
+                  <div class="col-12 f_l_r t16 c_333 text-center">
+                    <h4 class="title f_l_bl t32 c_222 text-center">You are ready to go!</h4>
+                    <p>Welcome to Beco Marketplace! Thank you for signning up with us!</p>
+                  </div>
+                  <div class="col-12 f_l_r t16 c_333 text-center">
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit sed do euismod tempor incididunt ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices gravida. Risus commodo viverra maecenas accumsan lacus vel facilisis.</p>
+                  </div>
+                  <div class="col-12 col-md-8 d-flex flex-row align-items-center justify-content-justify float-left p-0">
+                    <button class="btn btn-seller f_l_bl t12 c_fff text-uppercase" onclick="openBecozonForm()">Be part of the becozon seller</button>
+                  </div>
+                  <div class="col-12 col-md-4 d-flex flex-row align-items-center justify-content-justify p-0">
+                    <button class="btn btn-start f_l_bl t12 c_fff text-uppercase" onclick="closeWelcomeForm()">Start Now</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="becozon">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <button class="btn btn-back" onclick="openConfirmationTab()"><i class="fa fa-arrow-left"></i></button>
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <img class="img-responsive img-fluid" src="assets/images/becozon-img.png" />
+              </div>
+            </div>
+            <div action="#" class="row body f_l_r t16 c_333 text-center">
+              <h4 class="title f_l_bl t32 c_222 text-center">Help Becozon know more about your business</h4>
+              <p>Select a minimum of 3 products & services that your business might be keen in the future (1-3 years).</p>
+            </div>
+            <div class="row select">
+              <div class="col-12">
+                <div class="form-block radio-select row">
+                  <div class="col-12">
+                    <ul class="list-unstyled list-inline cat-list">
+                      <li class="list-inline-item">
+                        <label class="d-flex align-items-center justify-content-center">
+                          <input type="checkbox" name="future" value="supplies" checked>
+                          <img src="assets/images/becozon-truck.png" alt="Supplies">
+                          <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16"></span>
+                        </label>
+                        <span class="text f_l_b t16 c_222">Supplies</span>
+                      </li>
+                      <li class="list-inline-item">
+                        <label class="d-flex align-items-center justify-content-center">
+                          <input type="checkbox" name="future" value="web related">
+                          <img src="assets/images/becozon-content.png" alt="Web Related">
+                          <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16"></span>
+                        </label>
+                        <span class="text f_l_b t16 c_222">Web Related</span>
+                      </li>
+                      <li class="list-inline-item">
+                        <label class="d-flex align-items-center justify-content-center">
+                          <input type="checkbox" name="future" value="other services">
+                          <img src="assets/images/becozon-business.png" alt="Other Services">
+                          <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16"></span>
+                        </label>
+                        <span class="text f_l_b t16 c_222">Other Services</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row footer">
+              <div class="col-12">
+                <button class="btn btn-next f_l_b t12 c_fff text-center" onclick="openConfirmationTab()">Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="newProjectForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <h4 class="title f_l_bl t32 c_222 text-center">Create <span class="c_0080fe">New Project</span></h4>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <label class="label f_l_b t18 c_333">Your Project's Title</label>
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Project Title" value="" />
+              </div>
+              <div class="col-12">
+                <label class="label f_l_b t18 c_333">Project's Date</label>
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Today's Date" value="" />
+              </div>
+              <div class="col-12">
+                <button onclick="closeNewProjectForm()" class="btn btn-save btn-center f_l_bl t12 c_fff text-center text-uppercase d-flex flex-row align-items-center justify-content-center">Save Project</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="updateProjectForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <h4 class="title f_l_bl t32 c_222 text-center">Update <span class="c_0080fe">Project</span></h4>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <label class="label f_l_b t18 c_333">Your Project's Title</label>
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Project Title" value="" />
+              </div>
+              <div class="col-12">
+                <label class="label f_l_b t18 c_333">Project's Date</label>
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Today's Date" value="" />
+              </div>
+              <div class="col-12">
+                <button onclick="closeUpdateProjectForm()" class="btn btn-save btn-center f_l_bl t12 c_fff text-center text-uppercase d-flex flex-row align-items-center justify-content-center">Update Project</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="loginEmailForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <img class="img-responsive img-fluid" src="assets/images/login-img.png" alt="Login"/>
+                <h4 class="title f_l_bl t36 c_474747 text-center">Sign in</h4>
+                <h5 class="subtitle text-center f_l_bl t24 c_474747">Continue to <a href="#" class="c_0080fe link">Becozon Account</a></h5>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <input type="text" class="form-control f_l_li t16 c_b5b4b4" placeholder="email or phone" value="" />
+                <a href="#" class="label f_l_h t16 c_0080fe float-left" onclick="openLoginRecoverForm()">Forgot your email?</a>
+                <a href="#" class="label f_l_h t16 c_0080fe float-right" onclick="openSignUpForm()">Create Account</a>
+              </div>
+              <div class="col-12">
+                <button onclick="openLoginPassForm()" class="btn btn-loginEmail-next btn-center f_l_h t16 c_fff text-center d-flex flex-row align-items-center justify-content-center">Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="loginRecoverForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <img class="img-responsive img-fluid" src="assets/images/login-img.png" alt="Login"/>
+                <h4 class="title f_l_bl t36 c_474747 text-center">Account Recovery</h4>
+                <h5 class="subtitle text-center f_l_li t21 c_474747">Enter your mobile phone ensure that it's really you trying to sign in</h5>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <input type="text" class="form-control f_l_li t16 c_b5b4b4" placeholder="enter phone number" value="" />
+                <a href="#" class="label f_l_h t16 c_0080fe float-left">Need Help?</a>
+              </div>
+              <div class="col-12">
+                <button onclick="closeLoginRecoverForm()" class="btn btn-recoverSend-next btn-center f_l_h t16 c_fff text-center d-flex flex-row align-items-center justify-content-center">Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="loginPassForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <img class="img-responsive img-fluid" src="assets/images/login-img.png" alt="Login"/>
+                <h4 class="title f_l_bl t36 c_474747 text-center">Welcome</h4>
+                <h5 class="subtitle text-center f_l_bl t24 c_0080fe">"Becozon Username/email"</h5>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <input type="password" class="form-control f_l_li t16 c_b5b4b4" placeholder="enter your password" value="" />
+                <a href="#" class="label f_l_h t16 c_0080fe float-left" onclick="openLoginRecoverForm()">Forgot password?</a>
+              </div>
+              <div class="col-12">
+                <button onclick="openLoginOTPForm()" class="btn btn-loginPass-next btn-center f_l_h t16 c_fff text-center d-flex flex-row align-items-center justify-content-center">Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="loginOTPForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <img class="img-responsive img-fluid" src="assets/images/login-img.png" alt="Login"/>
+                <h4 class="title f_l_bl t36 c_474747 text-center">2-Step Verification</h4>
+                <h5 class="subtitle text-center f_l_li t21 c_474747">Additional precaution to ensure that it's really you trying to sign in</h5>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <input type="text" class="form-control f_l_li t16 c_b5b4b4" placeholder="enter phone number" value="" />
+                <a href="#" class="label f_l_h t16 c_0080fe float-left">Need Help?</a>
+              </div>
+              <div class="col-12">
+                <button onclick="openLoginOTPCodeForm()" class="btn btn-sendOTP-next btn-center f_l_h t16 c_fff text-center d-flex flex-row align-items-center justify-content-center">Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="loginOTPCodeForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <img class="img-responsive img-fluid" src="assets/images/login-img.png" alt="Login"/>
+                <h4 class="title f_l_bl t36 c_474747 text-center">2-Step Verification</h4>
+                <h5 class="subtitle text-center f_l_li t21 c_474747">A text message with a 4 digit verification code was sent to 'phone number'</h5>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <input type="text" class="form-control f_l_li t16 c_b5b4b4" placeholder="enter code" value="" />
+                <a href="#" class="label f_l_h t16 c_0080fe float-left">Need Help?</a>
+              </div>
+              <div class="col-12">
+                <button onclick="closeLoginOTPCodeForm()" class="btn btn-receiveOTP-next btn-center f_l_h t16 c_fff text-center d-flex flex-row align-items-center justify-content-center">Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function openSignUpForm(userType = '') {
+        closeWelcomeForm();
+        closeLoginEmailForm();
+        document.getElementById("signupForm").style.display = "block";
+
+        if (userType == '') {
+          $(".form-control.usertype").val('buyer');
+        }
+        else {
+          $(".form-control.usertype").val(userType);
+        }
+      }
+
+function closeSignUpForm() {
+  document.getElementById("signupForm").style.display = "none";
+}
+
+function openWelcomeForm(userType = '') {
+  closeSignUpForm();
+  $('#signupTab #welcome-tab').tab('show');
+  document.getElementById("welcomeForm").style.display = "block";
+
+  if(userType === 'buyer' || userType === '') {
+    $("#signupForm .asSeller").prop("checked", false);
+    $("#signupForm .asSeller").style.display = "none";
+  }
+  else {
+    $("#signupForm .asSeller").prop("checked", true);
+  }
+}
+
+function closeWelcomeForm() {
+  document.getElementById("welcomeForm").style.display = "none";
+}
+
+function openAutomotiveTab() {
+  $('#signupTab #automotive-tab').tab('show');
+}
+
+function openBusinessTab() {
+  $('#signupTab #business-tab').tab('show');
+}
+
+function openCategoriesTab() {
+  $('#signupTab #categories-tab').tab('show');
+}
+
+function openIndustrialTab() {
+  $('#signupTab #industrial-tab').tab('show');
+}
+
+function openMedicalTab() {
+  $('#signupTab #medical-tab').tab('show');
+}
+
+function openOfficeTab() {
+  $('#signupTab #office-tab').tab('show');
+}
+
+function openConfirmationTab() {
+  document.getElementById("becozon").style.display = "none";
+  document.getElementById("welcomeForm").style.display = "block";
+  $('#signupTab #confirmation-tab').tab('show');
+}
+
+function openBecozonForm() {
+  closeWelcomeForm();
+  document.getElementById("becozon").style.display = "block";
+}
+
+function closeBecozonForm() {
+  document.getElementById("signupForm").style.display = "none";
+  document.getElementById("becozon").style.display = "none";
+  document.getElementById("welcomeForm").style.display = "none";
+}
+
+function openNewProjectForm() {
+  document.getElementById("newProjectForm").style.display = "block";
+}
+
+function closeNewProjectForm() {
+  document.getElementById("newProjectForm").style.display = "none";
+}
+
+function openUpdateProjectForm() {
+  document.getElementById("updateProjectForm").style.display = "block";
+}
+
+function closeUpdateProjectForm() {
+  document.getElementById("updateProjectForm").style.display = "none";
+}
+
+function openLoginEmailForm() {
+  document.getElementById("loginEmailForm").style.display = "block";
+}
+
+function closeLoginEmailForm() {
+  document.getElementById("loginEmailForm").style.display = "none";
+}
+
+function openLoginPassForm() {
+  closeLoginEmailForm();
+  document.getElementById("loginPassForm").style.display = "block";
+}
+
+function closeLoginPassForm() {
+  document.getElementById("loginPassForm").style.display = "none";
+}
+
+function openLoginOTPForm() {
+  closeLoginPassForm();
+  document.getElementById("loginOTPForm").style.display = "block";
+}
+
+function closeLoginOTPForm() {
+  document.getElementById("loginOTPForm").style.display = "none";
+}
+
+function openLoginOTPCodeForm() {
+  closeLoginOTPForm();
+  document.getElementById("loginOTPCodeForm").style.display = "block";
+}
+
+function closeLoginOTPCodeForm() {
+  document.getElementById("loginOTPCodeForm").style.display = "none";
+}
+
+function openLoginRecoverForm() {
+  document.getElementById("loginRecoverForm").style.display = "block";
+}
+
+function closeLoginRecoverForm() {
+  closeLoginEmailForm();
+  closeLoginPassForm();
+  document.getElementById("loginRecoverForm").style.display = "none";
+}
+
+function autocomplete(inp, arr) {
+  /*the autocomplete function takes two arguments,
+    the text field element and an array of possible autocompleted values:*/
+    var currentFocus;
+  /*execute a function when someone writes in the text field:*/
+    inp.addEventListener("input", function(e) {
+      var a, b, i, val = this.value;
+      /*close any already open lists of autocompleted values*/
+        closeAllLists();
+      if (!val) { return false;}
+      currentFocus = -1;
+      /*create a DIV element that will contain the items (values):*/
+        a = document.createElement("DIV");
+      a.setAttribute("id", this.id + "autocomplete-list");
+      a.setAttribute("class", "autocomplete-items search-list f_r_li t14 c_333");
+      /*append the DIV element as a child of the autocomplete container:*/
+        this.parentNode.appendChild(a);
+      /*for each item in the array...*/
+        for (i = 0; i < arr.length; i++) {
+          /*check if the item starts with the same letters as the text field value:*/
+            if (arr[i].substr(0, val.length).toUpperCase() == val.toUpperCase()) {
+              /*create a DIV element for each matching element:*/
+                b = document.createElement("BUTTON");
+              b.setAttribute("class", "btn btn-secondary w-100 d-block");
+              /*make the matching letters bold:*/
+                b.innerHTML = "<strong>" + arr[i].substr(0, val.length) + "</strong>";
+              b.innerHTML += arr[i].substr(val.length);
+              /*insert a input field that will hold the current array item's value:*/
+                b.innerHTML += "<input type='hidden' value='" + arr[i] + "'>";
+              /*execute a function when someone clicks on the item value (DIV element):*/
+                b.addEventListener("click", function(e) {
+                  /*insert the value for the autocomplete text field:*/
+                    inp.value = this.getElementsByTagName("input")[0].value;
+                  /*close the list of autocompleted values,
+                    (or any other open lists of autocompleted values:*/
+                      closeAllLists();
+                    });
+                  a.appendChild(b);
+                }
+        }
+    });
+              /*execute a function presses a key on the keyboard:*/
+                inp.addEventListener("keydown", function(e) {
+                  var x = document.getElementById(this.id + "autocomplete-list");
+                  if (x) x = x.getElementsByTagName("div");
+                  if (e.keyCode == 40) {
+                    /*If the arrow DOWN key is pressed,
+                      increase the currentFocus variable:*/
+                      currentFocus++;
+                    /*and and make the current item more visible:*/
+                      addActive(x);
+                  } else if (e.keyCode == 38) { //up
+                    /*If the arrow UP key is pressed,
+                      decrease the currentFocus variable:*/
+                      currentFocus--;
+                    /*and and make the current item more visible:*/
+                      addActive(x);
+                  } else if (e.keyCode == 13) {
+                    /*If the ENTER key is pressed, prevent the form from being submitted,*/
+                      e.preventDefault();
+                    if (currentFocus > -1) {
+                      /*and simulate a click on the "active" item:*/
+                        if (x) x[currentFocus].click();
+                    }
+                  }
+                });
+              function addActive(x) {
+                /*a function to classify an item as "active":*/
+                  if (!x) return false;
+                /*start by removing the "active" class on all items:*/
+                  removeActive(x);
+                if (currentFocus >= x.length) currentFocus = 0;
+                if (currentFocus < 0) currentFocus = (x.length - 1);
+                /*add class "autocomplete-active":*/
+                  x[currentFocus].classList.add("autocomplete-active");
+              }
+              function removeActive(x) {
+                /*a function to remove the "active" class from all autocomplete items:*/
+                  for (var i = 0; i < x.length; i++) {
+                    x[i].classList.remove("autocomplete-active");
+                  }
+              }
+              function closeAllLists(elmnt) {
+                /*close all autocomplete lists in the document,
+                  except the one passed as an argument:*/
+                  var x = document.getElementsByClassName("autocomplete-items");
+                for (var i = 0; i < x.length; i++) {
+                  if (elmnt != x[i] && elmnt != inp) {
+                    x[i].parentNode.removeChild(x[i]);
+                  }
+                }
+              }
+              /*execute a function when someone clicks in the document:*/
+                document.addEventListener("click", function (e) {
+                  closeAllLists(e.target);
+                });
+}
+
+/*An array containing all the country names in the world:*/
+  var countries = ["Afghanistan","Albania","Algeria","Andorra","Angola","Anguilla","Antigua & Barbuda","Argentina","Armenia","Aruba","Australia","Austria","Azerbaijan","Bahamas","Bahrain","Bangladesh","Barbados","Belarus","Belgium","Belize","Benin","Bermuda","Bhutan","Bolivia","Bosnia & Herzegovina","Botswana","Brazil","British Virgin Islands","Brunei","Bulgaria","Burkina Faso","Burundi","Cambodia","Cameroon","Canada","Cape Verde","Cayman Islands","Central Arfrican Republic","Chad","Chile","China","Colombia","Congo","Cook Islands","Costa Rica","Cote D Ivoire","Croatia","Cuba","Curacao","Cyprus","Czech Republic","Denmark","Djibouti","Dominica","Dominican Republic","Ecuador","Egypt","El Salvador","Equatorial Guinea","Eritrea","Estonia","Ethiopia","Falkland Islands","Faroe Islands","Fiji","Finland","France","French Polynesia","French West Indies","Gabon","Gambia","Georgia","Germany","Ghana","Gibraltar","Greece","Greenland","Grenada","Guam","Guatemala","Guernsey","Guinea","Guinea Bissau","Guyana","Haiti","Honduras","Hong Kong","Hungary","Iceland","India","Indonesia","Iran","Iraq","Ireland","Isle of Man","Israel","Italy","Jamaica","Japan","Jersey","Jordan","Kazakhstan","Kenya","Kiribati","Kosovo","Kuwait","Kyrgyzstan","Laos","Latvia","Lebanon","Lesotho","Liberia","Libya","Liechtenstein","Lithuania","Luxembourg","Macau","Macedonia","Madagascar","Malawi","Malaysia","Maldives","Mali","Malta","Marshall Islands","Mauritania","Mauritius","Mexico","Micronesia","Moldova","Monaco","Mongolia","Montenegro","Montserrat","Morocco","Mozambique","Myanmar","Namibia","Nauro","Nepal","Netherlands","Netherlands Antilles","New Caledonia","New Zealand","Nicaragua","Niger","Nigeria","North Korea","Norway","Oman","Pakistan","Palau","Palestine","Panama","Papua New Guinea","Paraguay","Peru","Philippines","Poland","Portugal","Puerto Rico","Qatar","Reunion","Romania","Russia","Rwanda","Saint Pierre & Miquelon","Samoa","San Marino","Sao Tome and Principe","Saudi Arabia","Senegal","Serbia","Seychelles","Sierra Leone","Singapore","Slovakia","Slovenia","Solomon Islands","Somalia","South Africa","South Korea","South Sudan","Spain","Sri Lanka","St Kitts & Nevis","St Lucia","St Vincent","Sudan","Suriname","Swaziland","Sweden","Switzerland","Syria","Taiwan","Tajikistan","Tanzania","Thailand","Timor L'Este","Togo","Tonga","Trinidad & Tobago","Tunisia","Turkey","Turkmenistan","Turks & Caicos","Tuvalu","Uganda","Ukraine","United Arab Emirates","United Kingdom","United States of America","Uruguay","Uzbekistan","Vanuatu","Vatican City","Venezuela","Vietnam","Virgin Islands (US)","Yemen","Zambia","Zimbabwe"];
+
+/*initiate the autocomplete function on the "myInput" element, and pass along the countries array as possible autocomplete values:*/
+  autocomplete(document.getElementById("myInput"), countries);
+    </script>
+
+    <!-- Popper script -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.5/umd/popper.js"></script>
+    <!-- bootstrap script 4.0.0 -->
+    <script src="assets/third-party/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+
+    <!-- BEGIN css element queries 1.0.0 -->
+    <script src="assets/third-party/css-element-queries/1.0.0/src/ResizeSensor.js"></script>
+    <script src="assets/third-party/css-element-queries/1.0.0/src/ElementQueries.js"></script>
+
+    <!-- Ion Icons -->
+    <script src="https://unpkg.com/ionicons@4.5.0/dist/ionicons.js"></script>
+
+    <!-- Dropzone -->
+    <script src="assets/third-party/dropzone/5.7.0/dist/dropzone.js"></script>
+
+    <!-- Chosen -->
+    <script src='assets/third-party/chosen/1.8.7/chosen.jquery.min.js'></script>
+
+    <!-- REVOLUTION SETTINGS STYLES 5.1.6 -->
+    <script src="assets/third-party/revolution/5.1.6/js/jquery.themepunch.tools.min.js?rev=5.0"></script>
+    <script src="assets/third-party/revolution/5.1.6/js/jquery.themepunch.revolution.min.js?rev=5.0"></script>
+
+    <script src="assets/third-party/revolution/5.1.6/js/extensions/revolution.extension.video.min.js"></script>
+    <script src="assets/third-party/revolution/5.1.6/js/extensions/revolution.extension.slideanims.min.js"></script>
+    <script src="assets/third-party/revolution/5.1.6/js/extensions/revolution.extension.actions.min.js"></script>
+    <script src="assets/third-party/revolution/5.1.6/js/extensions/revolution.extension.layeranimation.min.js"></script>
+    <script src="assets/third-party/revolution/5.1.6/js/extensions/revolution.extension.kenburn.min.js"></script>
+    <script src="assets/third-party/revolution/5.1.6/js/extensions/revolution.extension.navigation.min.js"></script>
+    <script src="assets/third-party/revolution/5.1.6/js/extensions/revolution.extension.migration.min.js"></script>
+    <script src="assets/third-party/revolution/5.1.6/js/extensions/revolution.extension.parallax.min.js"></script>
+    <!-- Custom Slider -->
+    <script src="assets/js/revo-settings.js"></script>
+    <!-- For Maps -->
+    <script defer="" src="https://maps.googleapis.com/maps/api/js?key=AIzaSyAwr50oLLrPjw6-c6YZDTXF5gUWaj68j-g&amp;"></script>
+    <script>
+      function initialize(lat,lng, title, description, index) {
+        var center = window.innerWidth > 767 ? (lng - 0.01) : lng;
+
+        var mapCanvas = document.getElementById('map_canvas_'+index);
+        var myLatlng = new google.maps.LatLng(lat, lng);
+        var mapOptions = {
+          center: myLatlng,
+          zoom: 15,
+          mapTypeId: google.maps.MapTypeId.ROADMAP,
+          gestureHandling: 'cooperative',
+          mapTypeControl: true,
+          mapTypeControlOptions: {
+            style: google.maps.MapTypeControlStyle.HORIZONTAL_BAR,
+            position: google.maps.ControlPosition.TOP_RIGHT
+          },
+        }
+        var map = new google.maps.Map(mapCanvas, mapOptions);
+        var contentString = "<body><b>"+title+"</b><p>"+description+"</p></body>";
+        var infowindow = new google.maps.InfoWindow({
+          content: contentString
+        });
+        var marker = new google.maps.Marker({
+          position: myLatlng,
+          map: map
+        });
+        google.maps.event.addListener(infowindow, 'domready', function() {
+        });
+        infowindow.open(map,marker);
+      }
+    </script>
+
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- Contact form script -->
+    <script>
+      var baseURL = "";
+    </script>
+    <!-- Toast Script 1.3.1 -->
+    <script src="assets/third-party/toast/1.3.1/src/jquery.toast.js"></script>
+    <!-- Isotope 3.0.5 -->
+    <script src="assets/third-party/isotope/3.0.5/isotope.pkgd.min.js"></script>
+    <!-- ScrollpostStyler 0.7.0 -->
+    <script src="assets/third-party/scrollPosStyler/0.7.0/scrollPosStyler.js"></script>
+    <!-- jQuery UI datepicker -->
+    <script src="assets/third-party/jquery-ui/1.12.1/jquery-ui.min.js"></script>
+    <!-- Bootstrap Selectpicker -->
+    <script src="assets/third-party/bootstrap-select/1.13.0/js/bootstrap-select.min.js"></script>
+    <!-- Google Capcha  -->
+    <script src="https://www.google.com/recaptcha/api.js"></script>
+    <!-- Web Font Loader -->
+    <script src="https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js"></script>
+    <!-- Custom scripts in one -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
+

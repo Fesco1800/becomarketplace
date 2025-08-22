@@ -1,0 +1,1559 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Sellers</title>
+
+    <!-- Bootstrap 4.0.0 -->
+    <link rel="stylesheet" type="text/css" href="assets/third-party/bootstrap/4.5.0/css/bootstrap.min.css"/>
+    <!-- Font Awesome 5.0.8 -->
+    <link rel="stylesheet" type="text/css" href="assets/third-party/font-awesome/5.0.8/web-fonts-with-css/css/fontawesome-all.min.css"/>
+    <!-- Ion Icons -->
+    <link href="https://unpkg.com/ionicons@4.5.0/dist/css/ionicons.min.css" rel="stylesheet">
+    <!-- jQuery UI 1.12.1-->
+    <link rel="stylesheet" type="text/css" href="assets/third-party/jquery-ui/1.12.1/jquery-ui.min.css"/>
+    <!-- Bootstrap Select style -->
+    <link rel="stylesheet" type="text/css" href="assets/third-party/bootstrap-select/1.13.0/css/bootstrap-select.min.css">
+    <!-- TOAST style -->
+    <link rel="stylesheet" type="text/css" href="assets/third-party/toast/1.3.1/src/jquery.toast.css">
+    <!-- custom bootstrap css -->
+    <link rel="stylesheet" type="text/css" href="assets/css/custom.css"/>
+    <!-- theme css -->
+    <link rel="stylesheet" type="text/css" href="assets/css/theme.css"/>
+
+    <!-- REVOLUTION SETTINGS STYLES 5.1.6 -->
+    <link rel="stylesheet" type="text/css" href="assets/third-party/revolution/5.1.6/css/settings.css"/>
+    <link rel="stylesheet" type="text/css" href="assets/third-party/revolution/5.1.6/css/layers.css"/>
+
+    <!-- Dropzone -->
+    <link rel="stylesheet" href="assets/third-party/dropzone/5.7.0/dist/dropzone.css">
+    <!-- Chosen -->
+    <link rel="stylesheet" href="assets/third-party/chosen/1.8.7/chosen.min.css">
+
+    <!-- jQuery 3.2.0 -->
+    <script src="assets/third-party/jquery/3.2.0/jquery-3.2.0.min.js"></script>
+
+    <!-- Amcharts -->
+    <!--
+      <script src="assets/third-party/amcharts/4.9.17/core.js"></script>
+      <script src="assets/third-party/amcharts/4.9.17/charts.js"></script>
+      <script src="assets/third-party/amcharts/4.9.17/themes/animated.js"></script>
+      -->
+  </head>
+
+  <body class="custom theme">
+    <header class="container-fluid header buyer-seller b_fff sps">
+      <div class="container">
+        <div class="row top">
+          <div class="col-12"></div>
+        </div>
+        <div class="row bottom">
+          <nav class="col-12 navbar navbar-expand-lg d-flex justify-content-between">
+            <a href="#" class="link logo-link">
+              <img class="img-responsive img-fluid logo-blue" src="assets/images/logo-old.png" alt="Beco Marketplace">
+              <img class="img-responsive img-fluid logo-white" src="assets/images/logo-white.png" alt="Beco Marketplace">
+            </a>
+            <button class="navbar-toggler float-right" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <i class="fas fa-bars fa-lg"></i>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav justify-content-end list-md-inline text-center f_robo_m t16 c_333">
+                <li class="nav-item list-md-inline-item">
+                  <a class="nav-link" href="#">About Us</a>
+                </li>
+                <li class="nav-item list-md-inline-item">
+                  <a class="nav-link" href="#">Features</a>
+                </li>
+                <li class="nav-item list-md-inline-item">
+                  <a class="nav-link" href="contact.html">Contact Us</a>
+                </li>
+                <li class="nav-item list-md-inline-item login f_robo_b t14 c_0080fe">
+                  <a class="nav-link text-uppercase" href="#" onclick="openLoginEmailForm()">Log In</a>
+                </li>
+                <li class="nav-item list-md-inline-item signup f_robo_b t14 c_0080fe">
+                  <a class="nav-link text-uppercase" href="#" onclick="openSignUpForm()">Sign Up</a>
+                </li>
+              </ul>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <div class="containment buyer-seller-body">
+      <section class="container-fluid banner">
+        <div class="container">
+          <div class="row d-flex flex-row align-items-end justify-content-center">
+            <div class="left col-12  col-md-6 f_robo_l t20 c_333 d-flex flex-column align-items-left justify-content-center">
+              <h1 class="title f_l_l t60 c_222">Grow Your Business <br class="d-none d-xl-block" />With Becozon <br class="d-none d-xl-block" />Marketplace</h1>
+              <p>Take your business to the next level in this new era of digital sales transformation. Promote your business with fast sales automation on Becozon today.</p>
+              <a href="#" class="link f_robo_b t14 c_0080fe text-uppercase"><i class="fas fa-angle-down"></i> Discover More</a>
+            </div>
+            <div class="right col-12 col-md-6">
+              <div class="row">
+                <div class="col-12">
+                  <div class="block b_fff">
+                    <div class="tab-content" id="myTabContent">
+                      <div class="tab-pane fade show active" id="signup-mobile" role="tabpanel" aria-labelledby="sign-mobile-tab">
+                        <div class="row">
+                          <div class="col-12">
+                            <h4 class="title f_l_r t24 c_222">Sign up as a Seller</h4>
+                          </div>
+                        </div>
+                        <form class="form row">
+                          <div class="col-12">
+                            <input type="text" class="form-control field f_robo_li t16 c_333" placeholder="Name">
+                          </div>
+                          <div class="col-12">
+                            <input type="email" class="form-control field f_robo_li t16 c_333" placeholder="Email">
+                          </div> 
+                          <div class="col-12">
+                            <p class="f_robo_l t14 c_222">By continuing, you acknowledge that you accept Jobstreet's <a href="#" class="link f_robo_m">Privacy policies</a> and <a href="#" class="link f_robo_m">Terms & Conditions</a>.</p>
+                          </div> 
+                          <div class="col-12">
+                            <button type="submit" class="btn btn-center f_robo_b t14 c_fff text-uppercase">Sign Up</button>
+                          </div>
+                        </form>
+                      </div>
+                    </div>
+                  </div>
+                  <img class="img-responsive img-fluid person" src="assets/images/buyers-sellers/banner-sidebar-person.png" alt="Signup"/>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> 
+
+      <section class="container-fluid benefits">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <h4 class="title f_l_l t40 c_fff text-center">How Can Beco Help Your Business?</h4>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12 col-sm-6 col-md-4">
+              <div class="block f_robo_l t16 c_fff">
+                <div class="icon d-flex align-items-center justify-content-center">
+                  <img class="img-responsive img-fluid" src="assets/images/buyers-sellers/benefits-laptop-icon.png" alt="More Engagement"/>
+                </div>
+                <h5 class="subtitle f_l_r t20 c_fff text-center">More Engagement</h5>
+                <p>Great online user experience means prioritizing convenience of the customers when engaging with the products and services they want.</p>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4">
+              <div class="block f_robo_l t16 c_fff">
+                <div class="icon d-flex align-items-center justify-content-center">
+                  <img class="img-responsive img-fluid" src="assets/images/buyers-sellers/benefits-bar-chart-icon.png" alt="More Engagement"/>
+                </div>
+                <h5 class="subtitle f_l_r t20 c_fff text-center">Higher Conversion Rate</h5>
+                <p>Beco focuses on helping you convert potential customers through accessible and attractive storefront, fast and safe transactions, updated database, and reliable dispatch system.</p>
+              </div>
+            </div>
+            <div class="col-12 col-sm-6 col-md-4">
+              <div class="block f_robo_l t16 c_fff">
+                <div class="icon d-flex align-items-center justify-content-center">
+                  <img class="img-responsive img-fluid" src="assets/images/buyers-sellers/benefits-lock-icon.png" alt="More Engagement"/>
+                </div>
+                <h5 class="subtitle f_l_r t20 c_fff text-center">Easy & Secure Access</h5>
+                <p>No need to worry about building up your own online storefront from the ground up. The built-in sophisticated features in Beco makes transactions simple and safe.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container-fluid features">
+        <div class="container">
+          <div class="row row1 d-flex flex-column-reverse align-items-center justify-content-center flex-lg-row">
+            <div class="left col-12 col-lg-6 col-xl-5 f_robo_l t16 c_333">
+              <h4 class="title f_l_l t40 c_222">Sell Your Products & Services</h4>
+              <p>Expanding your business nowadays requires you to exploit the potential of ecommerce software. Sell your products and/or services online to reach a wider range of customers, including untapped leads. Completing orders is fast, secure and reliable, assuring every customer experience is a delight.</p>
+            </div>
+            <img class="img-responsive img-fluid" src="assets/images/buyers-sellers/seller-feature1-img.png" alt="Search for companies, products & services"/>
+          </div>
+          <div class="row row2 d-flex flex-column-reverse align-items-center justify-content-center flex-lg-row-reverse">
+            <div class="right col-12 col-lg-6 col-xl-5 f_robo_l t16 c_333">
+              <h4 class="title f_l_l t40 c_222">Showcase Portfolio and Services</h4>
+              <p>Most online customers nowadays will not willingly spend more than 15 seconds on an ecommerce site that is unclear and difficult to navigate. With Beco, however, you can showcase the quality of your products and services, making sure that the customers get the correct information they need, thereby reinforcing your brand to the public.</p>
+            </div>
+            <img class="img-responsive img-fluid" src="assets/images/buyers-sellers/seller-feature2-img.png" alt="Search for companies, products & services"/>
+          </div>
+          <div class="row row3 d-flex flex-column-reverse align-items-center justify-content-center flex-lg-row">
+            <div class="right col-12 col-lg-6 col-xl-5 f_robo_l t16 c_333">
+              <h4 class="title f_l_l t40 c_222">Recieve Meeting, Proposals, Quotation, <br class="d-none d-xl-block" />and Information Requests</h4>
+              <p>An ecommerce platform must be multifunctional for smoother transactions, not just on the customer’s end, but yours as well. Transparency and engagement with customers or clients build trust in your brand. Your customers know they can reach you anytime for important information.</p>
+            </div>
+            <img class="img-responsive img-fluid" src="assets/images/buyers-sellers/seller-feature3-img.png" alt="Search for companies, products & services"/>
+          </div>
+          <div class="row row4 d-flex flex-column-reverse align-items-center justify-content-center flex-lg-row-reverse">
+            <div class="left col-12 col-lg-6 col-xl-5 f_robo_l t16 c_333">
+              <h4 class="title f_l_l t40 c_222">Create Quotations in Seconds</h4>
+              <p>It only takes a few seconds to create important documents for clients reducing the possibility of losing a potential customer who wants to get more information. You are assured that the quotations you send are accurate, too.</p>
+            </div>
+            <img class="img-responsive img-fluid" src="assets/images/buyers-sellers/seller-feature4-img.png" alt="Search for companies, products & services"/>
+          </div>
+          <div class="row row5 d-flex flex-column-reverse align-items-center justify-content-center flex-lg-row">
+            <div class="right col-12 col-lg-6 col-xl-5 f_robo_l t16 c_333">
+              <h4 class="title f_l_l t40 c_222">Powerful Catalogue Systems</h4>
+              <p>Get consistent and quality product organization across your sales channels with the help of Beco. Organizing complex information such as product types, processing third-party product data, maintaining specific pricing sheets, and managing products on multiple channels only takes a few clicks.</p>
+            </div>
+            <img class="img-responsive img-fluid" src="assets/images/buyers-sellers/seller-feature5-img.png" alt="Search for companies, products & services"/>
+          </div>
+          <div class="row row6 d-flex flex-column-reverse align-items-center justify-content-center flex-lg-row-reverse">
+            <div class="left col-12 col-lg-6 col-xl-5 f_robo_l t16 c_333">
+              <h4 class="title f_l_l t40 c_222">Receive Digitally Signed Quotes & Contracts</h4>
+              <p>Important transaction documents like contracts and quotations can be done without hassle through Beco. The entire process is simplified because the sales process is automated, greatly reducing errors and bottlenecks.</p>
+            </div>
+            <img class="img-responsive img-fluid" src="assets/images/buyers-sellers/seller-feature6-img.png" alt="Search for companies, products & services"/>
+          </div>
+          <div class="row row7 d-flex flex-column-reverse align-items-center justify-content-center flex-lg-row">
+            <div class="left col-12 col-lg-6 col-xl-5 f_robo_l t16 c_333">
+              <h4 class="title f_l_l t40 c_222">Effective Sales Management Tool & CRM</h4>
+              <p>Get the best-in-class full experience with Beco as you evolve your traditional sales management. Nowadays, you need to keep connections with customers to influence their purchasing decisions. CRM gives you a customer’s 360-degree profile of sales history, preferences, and networks. Your customers will feel that your marketing and sales are geared specifically for them.</p>
+            </div>
+            <img class="img-responsive img-fluid" src="assets/images/buyers-sellers/seller-feature7-img.png" alt="Search for companies, products & services"/>
+          </div>
+          <div class="row row8 d-flex flex-column-reverse align-items-center justify-content-center flex-lg-row-reverse">
+            <div class="left col-12 col-lg-6 col-xl-5 f_robo_l t16 c_333">
+              <h4 class="title f_l_l t40 c_222">Integrated with Telecommunications</h4>
+              <p>Online customers are meticulous when it comes to product information, therefore you need to convert that interest into a confident purchase. By integrating your online store with e-commerce telecommunications, you build trust and confidence in your customers whether pre-sale or post-sale.</p>
+            </div>
+            <img class="img-responsive img-fluid" src="assets/images/buyers-sellers/seller-feature8-img.png" alt="Search for companies, products & services"/>
+          </div>
+        </div>
+      </section>
+
+      <section class="container-fluid companies">
+        <div class="container">
+          <div class="row">
+            <div class="col-12">
+              <h4 class="title text-center f_l_l t40 c_fff">Trusted by 800+ Companies</h4>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-12">
+              <div id="carouselCompany" class="carousel slide row" data-ride="carousel">
+                <ol class="carousel-indicators">
+                  <li data-target="#carouselCompany" data-slide-to="0" class="active"></li>
+                  <li data-target="#carouselCompany" data-slide-to="1"></li>
+                  <li data-target="#carouselCompany" data-slide-to="2"></li>
+                </ol>
+                <div class="carousel-inner col-12">
+                  <div class="carousel-item active">
+                    <div class="row">
+                      <div class="col-6 col-sm-4 col-md-3">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                      <div class="col-6 col-sm-4 col-md-3 col-half-offset">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                      <div class="col-6 col-sm-4 col-md-3 col-half-offset">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                      <div class="col-6 col-sm-4 col-md-3 col-half-offset">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                      <div class="col-6 col-sm-4 col-md-3 col-half-offset">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <div class="row">
+                      <div class="col-6 col-sm-4 col-md-3">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                      <div class="col-6 col-sm-4 col-md-3 col-half-offset">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                      <div class="col-6 col-sm-4 col-md-3 col-half-offset">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                      <div class="col-6 col-sm-4 col-md-3 col-half-offset">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                      <div class="col-6 col-sm-4 col-md-3 col-half-offset">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <div class="row">
+                      <div class="col-6 col-sm-4 col-md-3">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                      <div class="col-6 col-sm-4 col-md-3 col-half-offset">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                      <div class="col-6 col-sm-4 col-md-3 col-half-offset">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                      <div class="col-6 col-sm-4 col-md-3 col-half-offset">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                      <div class="col-6 col-sm-4 col-md-3 col-half-offset">
+                        <div class="block d-flex flex-column align-items-center justify-content-center f_l_r t18 c_fff">
+                          <div class="icon"></div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container-fluid calltoact">
+        <div class="container">
+          <div class="row">
+            <div class="left col-12 col-md-6 f_robo_l t20 c_333">
+              <h5 class="subtitle f_l_l t32 c_222">Join us as a Beco Seller now!</h5>
+              <h4 class="title f_l_l t60 c_222">Sign Up for <span class="f_l_b c_0080fe text-uppercase">Free</span></h4>
+              <p>Sign up for free as a seller to level up your business.</p>
+              <a href="#" class="link f_robo_b t14 c_fff text-uppercase">Sign Up Now</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <footer class="container-fluid buyer-seller-footer">
+      <div class="row b_f5f9fc"><p class="f_robo_l t14 c_333 w-100 text-center"><i class="far fa-copyright"></i> 2020 Marketplace. Trademarks and brands are the property of their respective owners.</p></div>
+    </footer>
+
+    <div class="form-popup" id="signupForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <button class="btn btn-close" onclick="closeSignUpForm()"><i class="far fa-times-circle"></i></button>
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <h4 class="title f_l_bl t32 c_222 text-center">Welcome! Let's create your profile</h4>
+                <p>Let others get to know you better! You can do these later.</p>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <input type="email" class="form-control f_l_i t14 c_333" placeholder="Email" value="" />
+              </div>
+              <div class="col-12">
+                <input type="password" class="form-control f_l_i t14 c_333" placeholder="Password" value="" />
+              </div>
+              <div class="col-12">
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Name" value="" />
+              </div>
+              <div class="col-12">
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Contact No." value="" />
+              </div>
+              <!--
+                <div class="col-12">
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Company Name" value="" />
+                </div>
+                <div class="col-12">
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Registered Business No." value="" />
+                </div>
+              -->
+              <div class="col-12 d-none">
+                <input type="hidden" class="form-control userType f_l_i t14 c_333" value="" />
+              </div>
+              <div class="col-12">
+                <button onclick="openWelcomeForm()" class="btn btn-continue btn-center f_l_bl t12 c_fff text-center text-uppercase d-flex flex-row align-items-center justify-content-center">Continue</button>
+              </div>
+            </div>
+            <div class="row footer">
+              <div class="col-12 f_l_r t14 c_717171 text-center">
+                <p>By continuing, you acknowledge that you accept JobStreet's <a class="link f_l_b t14 c_0080fe">Privacy Policy</a> and <a class="link f_l_b t14 c_0080fe">Terms & Conditions</a></p>
+              </div>
+              <div class="col-12 f_l_b t14 c_0080fe">
+                <p>Already a member? <a class="link text-center f_l_b t14 c_0080fe">Log in</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="welcomeForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <button class="btn btn-close" onclick="closeWelcomeForm()"><i class="far fa-times-circle"></i></button>
+          <div class="container-fluid">
+            <div class="row body f_l_r t20 c_333">
+              <div class="col-12 d-flex align-items-center justify-content-center">
+                <ul class="nav nav-tabs" id="signupTab" role="tablist">
+                  <li class="nav-item">
+                    <a class="nav-link active" id="welcome-tab" data-toggle="tab" href="#welcome" role="tab" aria-controls="home" aria-selected="true"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" id="automotive-tab" data-toggle="tab" href="#automotive" role="tab" aria-controls="automotive" aria-selected="false"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" id="business-tab" data-toggle="tab" href="#business" role="tab" aria-controls="business" aria-selected="false"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" id="categories-tab" data-toggle="tab" href="#categories" role="tab" aria-controls="categories" aria-selected="false"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" id="industrial-tab" data-toggle="tab" href="#industrial" role="tab" aria-controls="industrial" aria-selected="false"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" id="medical-tab" data-toggle="tab" href="#medical" role="tab" aria-controls="medical" aria-selected="false"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" id="office-tab" data-toggle="tab" href="#office" role="tab" aria-controls="office" aria-selected="false"></a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" id="confirmation-tab" data-toggle="tab" href="#confirmation" role="tab" aria-controls="confirmation" aria-selected="false"></a>
+                  </li>
+                </ul>
+              </div>
+              <div class="tab-content col-12" id="myTabContent">
+                <div class="tab-pane fade show active" id="welcome" role="tabpanel" aria-labelledby="welcome-tab">
+                  <div class="col-12">
+                    <div class="text-center block">
+                      <img src="assets/images/signup-welcome-picture.png" class="rounded" alt="Welcome">
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <p class="email f_l_r t16 c_333 text-center">emailaddress@company.com</p>
+                    <h4 class="title f_l_bl t32 c_222 text-center">Welcome to <span class="c_0080fe">Beco Marketplace</span> Demi! <button class="btn btn-edit" onclick="openSignUpForm()"><i class="fas fa-pencil-alt"></i></button></h4>
+                  </div>
+                  <div class="col-12 f_l_r t20 c_333">
+                    <p>Finish setting up your profile to save ideas, get personalized recommendations and more.</p>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-next f_l_b t12 c_fff text-uppercase" onclick="openAutomotiveTab()">Next</button>
+                  </div>
+                  <div class="col-12">
+                    <div class="custom-control custom-checkbox asSeller d-flex flex-row align-items-center justify-content-center">
+                      <input type="checkbox" class="custom-control-input" id="asSeller">
+                      <label class="custom-control-label f_l_r t14 c_333" for="asSeller">Sign me up as a Beco Seller</label>
+                    </div>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="automotive" role="tabpanel" aria-labelledby="automotive-tab">
+                  <div class="col-12 d-flex justify-content-center">
+                    <ul class="list-inline list-unstyled bread f_l_r t10 c_7fbffe">
+                      <li class="list-inline-item"><a href="#" class="link" onclick="openWelcomeForm()">Main</a></li>
+                      <li class="list-inline-item active">Automotive</li>
+                    </ul> 
+                  </div>
+                  <div class="col-12">
+                    <h4 class="title f_l_bl t32 c_222 text-center">Select your business industry</h4>
+                  </div>
+                  <div class="col-12 d-flex align-items-center justify-content-center">
+                    <div class="search-field float-left collapse" id="searchbar">
+                      <div class="input-group">
+                        <input type="text" class="form-control f_l_r t16 c_222" aria-label="I am interested in ..." placeholder="I am interested in ...">
+                        <div class="input-group-append">
+                          <button class="btn btn-search btn-outline-secondary" type="button"><i class="fas fa-search"></i></button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-block radio-select row">
+                      <div class="col-12">
+                        <ul class="list-unstyled list-inline cat-list">
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="rental">
+                              <img src="assets/images/automotive1.png" alt="Industrial">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Rental</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="car and boat dealer">
+                              <img src="assets/images/automotive2.png" alt="Business">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Car & Boat Dealer</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="maintenance boats">
+                              <img src="assets/images/automotive3.png" alt="Automotive">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Maintenance Boats</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="performance cosmetics and grooming">
+                              <img src="assets/images/automotive4.png" alt="Medical">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Performance Cosmetic & Grooming</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="accessories and spare parts">
+                              <img src="assets/images/automotive5.png" alt="COnsumer">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Accessories & Spare Parts</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="heavy vehicles">
+                              <img src="assets/images/automotive6.png" alt="COnsumer">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Heavy Vehicles</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="motorcycle">
+                              <img src="assets/images/automotive7.png" alt="COnsumer">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Motorcycle</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="automotive" value="general information">
+                              <img src="assets/images/automotive8.png" alt="COnsumer">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">General Information</span>
+                            </label>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-next f_l_bl t12 c_fff text-uppercase" onclick="openBusinessTab()">Next</button>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="business" role="tabpanel" aria-labelledby="business-tab">
+                  <div class="col-12 d-flex justify-content-center">
+                    <ul class="list-inline list-unstyled bread f_l_r t10 c_7fbffe">
+                      <li class="list-inline-item"><a href="#" class="link" onclick="openWelcomeForm()">Main</a></li>
+                      <li class="list-inline-item active">Business</li>
+                    </ul> 
+                  </div>
+                  <div class="col-12">
+                    <h4 class="title f_l_bl t32 c_222 text-center">Select your business industry</h4>
+                  </div>
+                  <div class="col-12 d-flex align-items-center justify-content-center">
+                    <div class="search-field float-left collapse" id="searchbar">
+                      <div class="input-group">
+                        <input type="text" class="form-control f_l_r t16 c_222" aria-label="I am interested in ..." placeholder="I am interested in ...">
+                        <div class="input-group-append">
+                          <button class="btn btn-search btn-outline-secondary" type="button"><i class="fas fa-search"></i></button>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <div class="form-block radio-select row">
+                      <div class="col-12">
+                        <ul class="list-unstyled list-inline cat-list">
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="business" value="business and finance">
+                              <img src="assets/images/business1.png" alt="Supplies">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Business & Finance</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="business" value="computers and gadgets">
+                              <img src="assets/images/business2.png" alt="Web Related">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Computers & Gadgets</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="business" value="investment and insurance">
+                              <img src="assets/images/business3.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Investment & Insurance</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="business" value="administration ad software">
+                              <img src="assets/images/business4.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Administration & Software</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="business" value="organization and consultants">
+                              <img src="assets/images/business5.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Organization & Consultants</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="business" value="real estate and marketing">
+                              <img src="assets/images/business6.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Real Estate & Marketing</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="business" value="services and consultants">
+                              <img src="assets/images/business7.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Services & Consultants</span>
+                            </label>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-next f_l_bl t12 c_fff text-uppercase" onclick="openCategoriesTab()">Next</button>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="categories" role="tabpanel" aria-labelledby="categories-tab">
+                  <div class="col-12 d-flex justify-content-center">
+                    <ul class="list-inline list-unstyled bread f_l_r t10 c_7fbffe">
+                      <li class="list-inline-item"><a href="#" class="link" onclick="openWelcomeForm()">Main</a></li>
+                      <li class="list-inline-item active">Categories</li>
+                    </ul> 
+                  </div>
+                  <div class="col-12">
+                    <h4 class="title f_l_bl t32 c_222 text-center">Select your business industry</h4>
+                  </div>
+                  <div class="col-12 d-flex align-items-center justify-content-center">
+                    <div class="search-field float-left collapse" id="searchbar">
+                      <div class="input-group">
+                        <input type="text" class="form-control f_l_r t16 c_222" aria-label="I am interested in ..." placeholder="I am interested in ...">
+                        <div class="input-group-append">
+                          <button class="btn btn-search btn-outline-secondary" type="button"><i class="fas fa-search"></i></button>
+                        </div>
+                      </div>
+                    </div>
+                  </div> 
+                  <div class="col-12">
+                    <div class="form-block radio-select row">
+                      <div class="col-12">
+                        <ul class="list-unstyled list-inline cat-list">
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="categories" value="industrial">
+                              <img src="assets/images/categories1.png" alt="Supplies">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Industrial</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="categories" value="business">
+                              <img src="assets/images/categories2.png" alt="Web Related">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Business</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="categories" value="automotive">
+                              <img src="assets/images/categories3.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Automotive</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="categories" value="medical">
+                              <img src="assets/images/categories4.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Medical</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="categories" value="consumer">
+                              <img src="assets/images/categories5.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Consumer</span>
+                            </label>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-next f_l_bl t12 c_fff text-uppercase" onclick="openIndustrialTab()">Next</button>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="industrial" role="tabpanel" aria-labelledby="industrial-tab">
+                  <div class="col-12 d-flex justify-content-center">
+                    <ul class="list-inline list-unstyled bread f_l_r t10 c_7fbffe">
+                      <li class="list-inline-item"><a href="#" class="link" onclick="openWelcomeForm()">Main</a></li>
+                      <li class="list-inline-item active">Industrial</li>
+                    </ul> 
+                  </div>
+                  <div class="col-12">
+                    <h4 class="title f_l_bl t32 c_222 text-center">Select your business industry</h4>
+                  </div>
+                  <div class="col-12 d-flex align-items-center justify-content-center">
+                    <div class="search-field float-left collapse" id="searchbar">
+                      <div class="input-group">
+                        <input type="text" class="form-control f_l_r t16 c_222" aria-label="I am interested in ..." placeholder="I am interested in ...">
+                        <div class="input-group-append">
+                          <button class="btn btn-search btn-outline-secondary" type="button"><i class="fas fa-search"></i></button>
+                        </div>
+                      </div>
+                    </div>
+                  </div> 
+                  <div class="col-12">
+                    <div class="form-block radio-select row">
+                      <div class="col-12">
+                        <ul class="list-unstyled list-inline cat-list">
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="industrial" value="building and construction">
+                              <img src="assets/images/industrial1.png" alt="Supplies">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Building & COnstruction</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="industrial" value="industrial equipment and supplies">
+                              <img src="assets/images/industrial2.png" alt="Web Related">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Industrial Equipment & Supplies</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="industrial" value="commercial equipment and supplies">
+                              <img src="assets/images/industrial3.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Commercial Equipment & Supplies</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="industrial" value="mechanical and electrical">
+                              <img src="assets/images/industrial4.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Mechanical & Electrical</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="industrial" value="marine and chemical">
+                              <img src="assets/images/industrial5.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Marine & Chemicals</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="industrial" value="transport and logistics">
+                              <img src="assets/images/industrial6.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Transport & Logistics</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="industrial" value="life sciences and professional">
+                              <img src="assets/images/industrial7.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Life Sciences & Professional Services</span>
+                            </label>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-next f_l_bl t12 c_fff text-uppercase" onclick="openMedicalTab()">Next</button>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="medical" role="tabpanel" aria-labelledby="medical-tab">
+                  <div class="col-12 d-flex justify-content-center">
+                    <ul class="list-inline list-unstyled bread f_l_r t10 c_7fbffe">
+                      <li class="list-inline-item"><a href="#" class="link" onclick="openWelcomeForm()">Main</a></li>
+                      <li class="list-inline-item active">Medical</li>
+                    </ul> 
+                  </div>
+                  <div class="col-12">
+                    <h4 class="title f_l_bl t32 c_222 text-center">Select your business industry</h4>
+                  </div>
+                  <div class="col-12 d-flex align-items-center justify-content-center">
+                    <div class="search-field float-left collapse" id="searchbar">
+                      <div class="input-group">
+                        <input type="text" class="form-control f_l_r t16 c_222" aria-label="I am interested in ..." placeholder="I am interested in ...">
+                        <div class="input-group-append">
+                          <button class="btn btn-search btn-outline-secondary" type="button"><i class="fas fa-search"></i></button>
+                        </div>
+                      </div>
+                    </div>
+                  </div> 
+                  <div class="col-12">
+                    <div class="form-block radio-select row">
+                      <div class="col-12">
+                        <ul class="list-unstyled list-inline cat-list">
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="medical equipment">
+                              <img src="assets/images/medical1.png" alt="Supplies">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Medical Equipment</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="products">
+                              <img src="assets/images/medical2.png" alt="Web Related">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Products</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="medical information">
+                              <img src="assets/images/medical3.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Medical Information</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="anesthesiology">
+                              <img src="assets/images/medical4.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Anesthesiology</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="cardiology">
+                              <img src="assets/images/medical5.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Cardiology</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="dentistry">
+                              <img src="assets/images/medical6.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Dentistry</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="dermatology">
+                              <img src="assets/images/medical7.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Dermatology</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="diagnostic radiology">
+                              <img src="assets/images/medical8.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Diagnostic Radiology</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="medical" value="ear, nose and throat">
+                              <img src="assets/images/medical9.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Ear, Nose & Throat</span>
+                            </label>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-next f_l_bl t12 c_fff text-uppercase" onclick="openOfficeTab()">Next</button>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="office" role="tabpanel" aria-labelledby="office-tab">
+                  <div class="col-12 d-flex justify-content-center">
+                    <ul class="list-inline list-unstyled bread f_l_r t10 c_7fbffe">
+                      <li class="list-inline-item"><a href="#" class="link" onclick="openWelcomeForm()">Main</a></li>
+                      <li class="list-inline-item active">Office</li>
+                    </ul> 
+                  </div>
+                  <div class="col-12">
+                    <h4 class="title f_l_bl t32 c_222 text-center">Select your business industry</h4>
+                  </div>
+                  <div class="col-12 d-flex align-items-center justify-content-center">
+                    <div class="search-field float-left collapse" id="searchbar">
+                      <div class="input-group">
+                        <input type="text" class="form-control f_l_r t16 c_222" aria-label="I am interested in ..." placeholder="I am interested in ...">
+                        <div class="input-group-append">
+                          <button class="btn btn-search btn-outline-secondary" type="button"><i class="fas fa-search"></i></button>
+                        </div>
+                      </div>
+                    </div>
+                  </div> 
+                  <div class="col-12">
+                    <div class="form-block radio-select row">
+                      <div class="col-12">
+                        <ul class="list-unstyled list-inline cat-list">
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="office" value="cleaning">
+                              <img src="assets/images/office1.png" alt="Supplies">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Cleaning</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="office" value="repair">
+                              <img src="assets/images/office2.png" alt="Web Related">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Repair</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="office" value="renovations">
+                              <img src="assets/images/office3.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Renovations</span>
+                            </label>
+                          </li>
+                          <li class="list-inline-item">
+                            <label class="d-flex align-items-center justify-content-center">
+                              <input type="checkbox" name="office" value="movers">
+                              <img src="assets/images/office4.png" alt="Other Services">
+                              <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16">Movers</span>
+                            </label>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-next f_l_bl t12 c_fff text-uppercase" onclick="openConfirmationTab()">Next</button>
+                  </div>
+                </div>
+                <div class="tab-pane fade" id="confirmation" role="tabpanel" aria-labelledby="confirmation-tab">
+                  <div class="col-12 f_l_r t16 c_333 text-center">
+                    <h4 class="title f_l_bl t32 c_222 text-center">You are ready to go!</h4>
+                    <p>Welcome to Beco Marketplace! Thank you for signning up with us!</p>
+                  </div>
+                  <div class="col-12 f_l_r t16 c_333 text-center">
+                    <p>Get ready to find the best solutions and tools for your business! Create new partnerships, synergize your business strategies and more! Once again, thank you for being part of Beco Marketplace.</p>
+                  </div>
+                  <div class="col-12 f_l_r t16 c_333 text-center">
+                    <h4 class="title f_l_bl t32 c_222 text-center">Just one last step</h4>
+                    <div class="row no-gutters form">
+                      <div class="col-12">
+                        <input type="text" class="form-control f_l_i t14 c_333" placeholder="Contact No." value="" />
+                      </div>
+                      <div class="col-12">
+                        <input type="text" class="form-control f_l_i t14 c_333" placeholder="Company Name" value="" />
+                      </div>
+                      <div class="col-12">
+                        <input type="text" class="form-control f_l_i t14 c_333" placeholder="Registered Business No." value="" />
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-12 col-md-8 d-flex flex-row align-items-center justify-content-justify float-left p-0">
+                    <button class="btn btn-seller f_l_bl t12 c_fff text-uppercase" onclick="openBecozonForm()">Be part of the becozon seller</button>
+                  </div>
+                  <div class="col-12 col-md-4 d-flex flex-row align-items-center justify-content-justify p-0">
+                    <button class="btn btn-start f_l_bl t12 c_fff text-uppercase" onclick="closeWelcomeForm()">Start Now</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="becozon">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <button class="btn btn-back" onclick="openConfirmationTab()"><i class="fa fa-arrow-left"></i></button>
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <img class="img-responsive img-fluid" src="assets/images/becozon-img.png" />
+              </div>
+            </div>
+            <div action="#" class="row body f_l_r t16 c_333 text-center">
+              <h4 class="title f_l_bl t32 c_222 text-center">Help Becozon know more about your business</h4>
+              <p>Select a minimum of 3 products & services that your business might be keen in the future (1-3 years).</p>
+            </div>
+            <div class="row select">
+              <div class="col-12">
+                <div class="form-block radio-select row">
+                  <div class="col-12">
+                    <ul class="list-unstyled list-inline cat-list">
+                      <li class="list-inline-item">
+                        <label class="d-flex align-items-center justify-content-center">
+                          <input type="checkbox" name="future" value="supplies" checked>
+                          <img src="assets/images/becozon-truck.png" alt="Supplies">
+                          <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16"></span>
+                        </label>
+                        <span class="text f_l_b t16 c_222">Supplies</span>
+                      </li>
+                      <li class="list-inline-item">
+                        <label class="d-flex align-items-center justify-content-center">
+                          <input type="checkbox" name="future" value="web related">
+                          <img src="assets/images/becozon-content.png" alt="Web Related">
+                          <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16"></span>
+                        </label>
+                        <span class="text f_l_b t16 c_222">Web Related</span>
+                      </li>
+                      <li class="list-inline-item">
+                        <label class="d-flex align-items-center justify-content-center">
+                          <input type="checkbox" name="future" value="other services">
+                          <img src="assets/images/becozon-business.png" alt="Other Services">
+                          <span class="block d-flex flex-column align-items-center justify-content-center f_l_b t16"></span>
+                        </label>
+                        <span class="text f_l_b t16 c_222">Other Services</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="row footer">
+              <div class="col-12">
+                <button class="btn btn-next f_l_b t12 c_fff text-center" onclick="openConfirmationTab()">Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="newProjectForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <h4 class="title f_l_bl t32 c_222 text-center">Create <span class="c_0080fe">New Project</span></h4>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <label class="label f_l_b t18 c_333">Your Project's Title</label>
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Project Title" value="" />
+              </div>
+              <div class="col-12">
+                <label class="label f_l_b t18 c_333">Project's Date</label>
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Today's Date" value="" />
+              </div>
+              <div class="col-12">
+                <button onclick="closeNewProjectForm()" class="btn btn-save btn-center f_l_bl t12 c_fff text-center text-uppercase d-flex flex-row align-items-center justify-content-center">Save Project</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="updateProjectForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <h4 class="title f_l_bl t32 c_222 text-center">Update <span class="c_0080fe">Project</span></h4>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <label class="label f_l_b t18 c_333">Your Project's Title</label>
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Project Title" value="" />
+              </div>
+              <div class="col-12">
+                <label class="label f_l_b t18 c_333">Project's Date</label>
+                <input type="text" class="form-control f_l_i t14 c_333" placeholder="Today's Date" value="" />
+              </div>
+              <div class="col-12">
+                <button onclick="closeUpdateProjectForm()" class="btn btn-save btn-center f_l_bl t12 c_fff text-center text-uppercase d-flex flex-row align-items-center justify-content-center">Update Project</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="loginEmailForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <img class="img-responsive img-fluid" src="assets/images/login-img.png" alt="Login"/>
+                <h4 class="title f_l_bl t36 c_474747 text-center">Sign in</h4>
+                <h5 class="subtitle text-center f_l_bl t24 c_474747">Continue to <a href="#" class="c_0080fe link">Becozon Account</a></h5>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <input type="text" class="form-control f_l_li t16 c_b5b4b4" placeholder="email or phone" value="" />
+                <a href="#" class="label f_l_h t16 c_0080fe float-left" onclick="openLoginRecoverForm()">Forgot your email?</a>
+                <a href="#" class="label f_l_h t16 c_0080fe float-right" onclick="openSignUpForm()">Create Account</a>
+              </div>
+              <div class="col-12">
+                <button onclick="openLoginPassForm()" class="btn btn-loginEmail-next btn-center f_l_h t16 c_fff text-center d-flex flex-row align-items-center justify-content-center">Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="loginRecoverForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <img class="img-responsive img-fluid" src="assets/images/login-img.png" alt="Login"/>
+                <h4 class="title f_l_bl t36 c_474747 text-center">Account Recovery</h4>
+                <h5 class="subtitle text-center f_l_li t21 c_474747">Enter your mobile phone ensure that it's really you trying to sign in</h5>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <input type="text" class="form-control f_l_li t16 c_b5b4b4" placeholder="enter phone number" value="" />
+                <a href="#" class="label f_l_h t16 c_0080fe float-left">Need Help?</a>
+              </div>
+              <div class="col-12">
+                <button onclick="closeLoginRecoverForm()" class="btn btn-recoverSend-next btn-center f_l_h t16 c_fff text-center d-flex flex-row align-items-center justify-content-center">Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="loginPassForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <img class="img-responsive img-fluid" src="assets/images/login-img.png" alt="Login"/>
+                <h4 class="title f_l_bl t36 c_474747 text-center">Welcome</h4>
+                <h5 class="subtitle text-center f_l_bl t24 c_0080fe">"Becozon Username/email"</h5>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <input type="password" class="form-control f_l_li t16 c_b5b4b4" placeholder="enter your password" value="" />
+                <a href="#" class="label f_l_h t16 c_0080fe float-left" onclick="openLoginRecoverForm()">Forgot password?</a>
+              </div>
+              <div class="col-12">
+                <button onclick="openLoginOTPForm()" class="btn btn-loginPass-next btn-center f_l_h t16 c_fff text-center d-flex flex-row align-items-center justify-content-center">Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="loginOTPForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <img class="img-responsive img-fluid" src="assets/images/login-img.png" alt="Login"/>
+                <h4 class="title f_l_bl t36 c_474747 text-center">2-Step Verification</h4>
+                <h5 class="subtitle text-center f_l_li t21 c_474747">Additional precaution to ensure that it's really you trying to sign in</h5>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <input type="text" class="form-control f_l_li t16 c_b5b4b4" placeholder="enter phone number" value="" />
+                <a href="#" class="label f_l_h t16 c_0080fe float-left">Need Help?</a>
+              </div>
+              <div class="col-12">
+                <button onclick="openLoginOTPCodeForm()" class="btn btn-sendOTP-next btn-center f_l_h t16 c_fff text-center d-flex flex-row align-items-center justify-content-center">Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="loginOTPCodeForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <img class="img-responsive img-fluid" src="assets/images/login-img.png" alt="Login"/>
+                <h4 class="title f_l_bl t36 c_474747 text-center">2-Step Verification</h4>
+                <h5 class="subtitle text-center f_l_li t21 c_474747">A text message with a 4 digit verification code was sent to 'phone number'</h5>
+              </div>
+            </div>
+            <div action="#" class="row form">
+              <div class="col-12">
+                <input type="text" class="form-control f_l_li t16 c_b5b4b4" placeholder="enter code" value="" />
+                <a href="#" class="label f_l_h t16 c_0080fe float-left">Need Help?</a>
+              </div>
+              <div class="col-12">
+                <button onclick="closeLoginOTPCodeForm()" class="btn btn-receiveOTP-next btn-center f_l_h t16 c_fff text-center d-flex flex-row align-items-center justify-content-center">Next</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="shortlistForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-12 f_l_r t16 c_333 text-center">
+                <h4 class="title f_l_bl t36 c_474747 text-center"><i class="fas fa-star"></i>Shortlist</h4>
+                <h5 class="subtitle text-center f_l_bl t24 c_0080fe">"Products / Services Name"</h5>
+              </div>
+            </div>
+            <div class="row form">
+              <div class="col-12">
+                <div class="row">
+                  <div class="col-12">
+                    <label class="f_l_h t16 c_333" for="shortlistDropdown">Add vendor to following project</label>
+                  </div>
+                </div>
+                <div class="row no-gutters">
+                  <div class="col-8">
+                    <div class="btn-group w-100" role="group">
+                      <button id="shortlistDropdown" type="button" class="btn btn-shortlist-dropdown btn-secondary text-left dropdown-toggle f_l_bl c_333" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Search...</button>
+                      <div class="dropdown-menu t16 c_333" aria-labelledby="shortlistDropdown">
+                        <input type="email" class="form-control f_l_li c_bfbfbf" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Enter email">
+                        <a class="dropdown-item" href="#">All Projects</a>
+                        <a class="dropdown-item" href="#">Website Project</a>
+                        <a class="dropdown-item" href="#">Logo Design Project</a>
+                        <a class="dropdown-item btn-create-shortlist" href="#"><i class="fas fa-plus"></i> Create New Project</a>
+                        <div class="dropdown-divider"></div>
+                        <a class="dropdown-item btn-create-shortlist" href="#"><i class="fas fa-plus"></i> Create New Project</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="col-4">
+                    <button onclick="closeShortlistForm()" class="btn btn-secondary btn-shortlist w-100 f_l_h t16 c_fff" >Shortlist</button>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-12">
+                    <a class="f_l_h t16 c_0080fe float-right" href="#"><i class="fas fa-plus"></i> Create New Project</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="sendInquiryForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <button onclick="closeSendInquiryForm()" class="btn btn-close btn-right"><i class="fas fa-times"></i></button>
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row heading">
+              <div class="col-3 p-0 pl-sm-3 pr-sm-3 d-none d-sm-flex align-items-center justify-content-center">
+                <img class="img-responsive img-fluid" src="assets/images/envelope.png" alt="Send Inquiry">
+              </div>
+              <div class="col-12 col-sm-9">
+                <h4 class="title f_l_bl t31 c_474747 text-center text-sm-left">Send your inquiry</h4>
+                <h5 class="subtitle f_l_b f_l_mi t20 c_474747 text-center text-sm-left">To: <span class="c_0080fe">Company Name Pte Ltd</span></h5>
+              </div>
+            </div>
+            <div class="row form">
+              <div class="col-12 col-sm-6 pr-sm-2">
+                <input type="text" class="form-control f_l_li t16 c_818181" placeholder="Your Name" value="" />
+              </div>
+              <div class="col-12 col-sm-6 pl-sm-2">
+                <input type="text" class="form-control f_l_li t16 c_818181" placeholder="Company Name" value="" />
+              </div>
+              <div class="col-12 col-sm-6 pr-sm-2">
+                <input type="text" class="form-control f_l_li t16 c_818181" placeholder="Mobile No." value="" />
+              </div>
+              <div class="col-12 col-sm-6 pl-sm-2">
+                <input type="email" class="form-control f_l_li t16 c_818181" placeholder="Your Email" value="" />
+              </div>
+              <div class="col-12">
+                <textarea class="form-control f_l_li t16 c_818181" placeholder="Your Message"></textarea>
+              </div>
+              <div class="col-12">
+                <button onclick="closeSendInquiryForm()" class="btn btn-send btn-center f_l_h t16 c_fff text-center d-flex flex-row align-items-center justify-content-center">Send Inquiry</button>
+              </div>
+              <div class="col-12 d-flex flex-row align-items-center">
+                <div class="custom-control custom-checkbox createPurchaser d-flex flex-row align-items-center justify-content-center col-8 pr-0">
+                  <input type="checkbox" class="custom-control-input" id="create_purchaser">
+                  <label class="custom-control-label f_l_li t16 c_818181" for="create_purchaser">Create a new Becozon purchased account with my information above</label>
+                </div>
+                <div class="col-4 p-0 d-flex justify-content-right justify-content-center">
+                  <a href="#" onclick="openLoginEmailForm()" class="link f_l_l t16 c_0080fe">Sign in</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="form-popup" id="loginRegisterForm">
+      <div class="d-flex flex-column align-items-center justify-content-center h-100">
+        <button onclick="closeLoginRegisterForm()" class="btn btn-close btn-right"><i class="fas fa-times"></i></button>
+        <div class="form-container">
+          <div class="container-fluid">
+            <div class="row">
+              <div class="left col-12 col-sm-6">
+                <div class="row heading">
+                  <div class="col-12">
+                    <h4 class="title f_l_bl t31 c_474747 text-center">Create a Free <span class="c_0080fe">Becozon Account</span></h4>
+                  </div>
+                </div>
+                <div class="row form">
+                  <div class="col-12">
+                    <input type="text" class="form-control f_l_li t16 c_818181" placeholder="Your Name" value="" />
+                  </div>
+                  <div class="col-12">
+                    <input type="text" class="form-control f_l_li t16 c_818181" placeholder="Company Name" value="" />
+                  </div>
+                  <div class="col-12">
+                    <input type="email" class="form-control f_l_li t16 c_818181" placeholder="Your Email" value="" />
+                  </div>
+                  <div class="col-12">
+                    <input type="text" class="form-control f_l_li t16 c_818181" placeholder="Mobile No." value="" />
+                  </div>
+                  <div class="col-12">
+                    <p class="f_l_li t16 c_818181 text-center">By continuing, you acknowledge that you accept Becozon's <a href="#" class="link f_l_mi c_0080fe">Privacy Policy</a> and <a href="#" class="link f_l_mi c_0080fe">Terms & Conditions</a></p>
+                    <button onclick="closeLoginRegisterForm()" class="btn btn-send btn-center f_l_h t16 c_fff text-center d-flex flex-row align-items-center justify-content-center">Create account</button>
+                  </div>
+                </div>
+              </div>
+              <div class="right col-12 col-sm-6 d-sm-flex flex-sm-column align-items-sm-center justify-content-sm-center">
+                <div class="row heading">
+                  <div class="col-12">
+                    <h4 class="title f_l_bl t31 c_474747 text-center text-sm-left"><span class="c_0080fe">Becozon</span> Login</h4>
+                  </div>
+                </div>
+                <div class="row form">
+                  <div class="col-12">
+                    <input type="text" class="form-control f_l_li t16 c_818181" placeholder="Username" value="" />
+                  </div>
+                  <div class="col-12">
+                    <input type="password" class="form-control f_l_li t16 c_818181" placeholder="Password" value="" />
+                  </div>
+                  <div class="col-12">
+                    <button onclick="closeLoginRegisterForm()" class="btn btn-send btn-center f_l_h t16 c_fff text-center d-flex flex-row align-items-center justify-content-center">Sign in</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      function openSignUpForm(userType = '') {
+        closeWelcomeForm();
+        closeLoginEmailForm();
+        document.getElementById("signupForm").style.display = "block";
+
+        if (userType == '') {
+          $(".form-control.usertype").val('buyer');
+        }
+        else {
+          $(".form-control.usertype").val(userType);
+        }
+      }
+
+function closeSignUpForm() {
+  document.getElementById("signupForm").style.display = "none";
+}
+
+function openWelcomeForm(userType = '') {
+  closeSignUpForm();
+  $('#signupTab #welcome-tab').tab('show');
+  document.getElementById("welcomeForm").style.display = "block";
+
+  if(userType === 'buyer' || userType === '') {
+    $("#signupForm .asSeller").prop("checked", false);
+    $("#signupForm .asSeller").style.display = "none";
+  }
+  else {
+    $("#signupForm .asSeller").prop("checked", true);
+  }
+}
+
+function closeWelcomeForm() {
+  document.getElementById("welcomeForm").style.display = "none";
+}
+
+function openAutomotiveTab() {
+  $('#signupTab #automotive-tab').tab('show');
+}
+
+function openBusinessTab() {
+  $('#signupTab #business-tab').tab('show');
+}
+
+function openCategoriesTab() {
+  $('#signupTab #categories-tab').tab('show');
+}
+
+function openIndustrialTab() {
+  $('#signupTab #industrial-tab').tab('show');
+}
+
+function openMedicalTab() {
+  $('#signupTab #medical-tab').tab('show');
+}
+
+function openOfficeTab() {
+  $('#signupTab #office-tab').tab('show');
+}
+
+function openConfirmationTab() {
+  document.getElementById("becozon").style.display = "none";
+  document.getElementById("welcomeForm").style.display = "block";
+  $('#signupTab #confirmation-tab').tab('show');
+}
+
+function openBecozonForm() {
+  closeWelcomeForm();
+  document.getElementById("becozon").style.display = "block";
+}
+
+function closeBecozonForm() {
+  document.getElementById("signupForm").style.display = "none";
+  document.getElementById("becozon").style.display = "none";
+  document.getElementById("welcomeForm").style.display = "none";
+}
+
+function openNewProjectForm() {
+  document.getElementById("newProjectForm").style.display = "block";
+}
+
+function closeNewProjectForm() {
+  document.getElementById("newProjectForm").style.display = "none";
+}
+
+function openUpdateProjectForm() {
+  document.getElementById("updateProjectForm").style.display = "block";
+}
+
+function closeUpdateProjectForm() {
+  document.getElementById("updateProjectForm").style.display = "none";
+}
+
+function openLoginEmailForm() {
+  closeSendInquiryForm();
+  document.getElementById("loginEmailForm").style.display = "block";
+}
+
+function closeLoginEmailForm() {
+  document.getElementById("loginEmailForm").style.display = "none";
+}
+
+function openLoginPassForm() {
+  closeLoginEmailForm();
+  document.getElementById("loginPassForm").style.display = "block";
+}
+
+function closeLoginPassForm() {
+  document.getElementById("loginPassForm").style.display = "none";
+}
+
+function openLoginOTPForm() {
+  closeLoginPassForm();
+  document.getElementById("loginOTPForm").style.display = "block";
+}
+
+function closeLoginOTPForm() {
+  document.getElementById("loginOTPForm").style.display = "none";
+}
+
+function openLoginOTPCodeForm() {
+  closeLoginOTPForm();
+  document.getElementById("loginOTPCodeForm").style.display = "block";
+}
+
+function closeLoginOTPCodeForm() {
+  document.getElementById("loginOTPCodeForm").style.display = "none";
+}
+
+function openLoginRecoverForm() {
+  document.getElementById("loginRecoverForm").style.display = "block";
+}
+
+function closeLoginRecoverForm() {
+  closeLoginEmailForm();
+  closeLoginPassForm();
+  document.getElementById("loginRecoverForm").style.display = "none";
+}
+
+function openShortlistForm() {
+  document.getElementById("shortlistForm").style.display = "block";
+}
+
+function closeShortlistForm() {
+  document.getElementById("shortlistForm").style.display = "none";
+}
+
+function openInquiryForm() {
+  document.getElementById("inquiryForm").style.display = "block";
+}
+
+function closeInquiryForm() {
+  document.getElementById("inquiryForm").style.display = "none";
+}
+
+function openSendInquiryForm() {
+  document.getElementById("sendInquiryForm").style.display = "block";
+}
+
+function closeSendInquiryForm() {
+  document.getElementById("sendInquiryForm").style.display = "none";
+}
+
+function openLoginRegisterForm() {
+  document.getElementById("loginRegisterForm").style.display = "block";
+}
+
+function closeLoginRegisterForm() {
+  document.getElementById("loginRegisterForm").style.display = "none";
+}
+    </script>
+
+    <!-- bootstrap script 4.0.0 -->
+    <script src="assets/third-party/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+
+    <!-- Scroll Pos Styler -->
+    <script src="assets/third-party/scrollPosStyler/0.7.0/scrollPosStyler.min.js"></script>
+
+    <!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+      <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
+    <![endif]-->
+
+    <!-- jQuery UI datepicker -->
+    <script src="assets/third-party/jquery-ui/1.12.1/jquery-ui.min.js"></script>
+    <!-- Custom scripts in one -->
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
